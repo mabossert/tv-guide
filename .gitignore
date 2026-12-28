@@ -2,3 +2,4 @@ guide.xml
 guide.xml.part
 __pycache__/
 .cache/
+ids.json

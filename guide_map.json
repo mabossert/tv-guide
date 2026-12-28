@@ -39,7 +39,7 @@
   },
   "shahid": {
    "format": "shahid",
-   "url": "https://api2.shahid.net/proxy/v2.1/shahid-epg-api/?csvChannelIds=1003218&from={day+0:%Y-%m-%d}T00:00:00.000Z&to={day+3:%Y-%m-%d}T23:59:59.999Z&country=SA&language=ar&Accept-Language=ar"
+   "url": "https://api2.shahid.net/proxy/v2.1/shahid-epg-api/?csvChannelIds={channels}&from={day+0:%Y-%m-%d}T00:00:00.000Z&to={day+3:%Y-%m-%d}T23:59:59.999Z&country=SA&language=ar&Accept-Language=ar"
   }
  },
  "clock_checks": {

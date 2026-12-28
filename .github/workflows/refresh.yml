@@ -25,8 +25,12 @@ jobs:
           path: .cache
           key: sources-${{ github.run_id }}
           restore-keys: sources-
+      - name: Look for channels that joined or left the playlist
+        env:
+          GIST_ID: ${{ secrets.GIST_ID }}
+        run: python3 discover.py --ids-out ids.json --cache .cache || echo "::warning::could not check for new channels; using the known ones"
       - name: Build
-        run: python3 build_guide.py -o guide.xml --cache .cache
+        run: python3 build_guide.py -o guide.xml --cache .cache --only ids.json
       - name: Publish as the only commit on the guide branch
         env:
           GH_TOKEN: ${{ github.token }}
@@ -37,3 +41,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add guide.xml && git commit -q -m "Update guide"
           git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" guide
+      - name: Remember the guides found for new channels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A auto_map.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update guides for new channels"
+          git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main

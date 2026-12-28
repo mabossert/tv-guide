@@ -9,3 +9,10 @@ Builds one XMLTV programme guide for a personal channel list from free public gu
 
 Listings belong to their respective sources, named in `guide_map.json`. There are no streams here.
 If you run one of those sources and want it left out, please open an issue.
+
+## New channels
+
+Before each build, `discover.py` compares the playlist with `guide_map.json`. For a channel it doesn't know, it looks
+for a guide with exactly the same name among the sources for that part of the world, and saves the result in
+`auto_map.json`. If there is none, the channel gets a "no schedule" label, and the search is repeated every month.
+Channels that left the playlist are left out of the guide.

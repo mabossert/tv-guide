@@ -7,7 +7,8 @@ guide_map.json maps each playlist tvg-id to a channel in a source guide. The out
 playlist's own tvg-ids, so the player can match them without changing the playlist entries.
 
 A source is an XMLTV address, or {"url", "format"} for the other formats in PARSERS. Channels in
-"placeholders" get a labelled "no schedule" entry wherever there is no real listing.
+"placeholders" get a labelled "no schedule" entry wherever there is no real listing. auto_map.json
+holds the same two lists for channels that discover.py found.
 """
 import argparse, gzip, json, os, re, subprocess, sys, tempfile
 from collections import Counter
@@ -32,11 +33,15 @@ def parse_time(s):
     return t
 
 
+def fill_url(url, channels, today):
+    """Put the dates and the wanted channels into a source's address."""
+    url = re.sub(r"\{day\+(\d+):([^}]+)\}", lambda m: (today + timedelta(days=int(m[1]))).strftime(m[2]), url)
+    return url.replace("{channels}", ",".join(sorted(channels)))
+
+
 def download(item):
     """Fetch a source; on failure fall back to the last good copy, if there is one."""
     name, url, cache = item
-    today = datetime.now(timezone.utc)
-    url = re.sub(r"\{day\+(\d+):([^}]+)\}", lambda m: (today + timedelta(days=int(m[1]))).strftime(m[2]), url)
     dest, tmp = cache / f"{name}.gz", cache / f"{name}.part"
     r = subprocess.run(["curl", "-qgsSfL", "--compressed", "-m", "120", "--retry", "2", "--proto", "=https",
                         "-o", str(tmp), "--url", url], capture_output=True, text=True)
@@ -86,7 +91,7 @@ def parse_blue(text):
 def parse_shahid(text):
     for c in json.loads(text)["items"]:
         for i in c["items"]:
-            if "غير متاح" not in i["title"]:  # "schedule not available"
+            if i["title"] and "غير متاح" not in i["title"]:  # "schedule not available"
                 yield c["channelId"], iso(i["actualFrom"]), iso(i["actualTo"]), i["title"], i.get("description") or ""
 
 
@@ -194,9 +199,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-o", "--output", default=str(HERE / "guide.xml"))
     ap.add_argument("--map", default=str(HERE / "guide_map.json"))
+    ap.add_argument("--only", help="JSON list of the tvg-ids now in the playlist; the others are left out")
     ap.add_argument("--cache", default=str(Path(tempfile.gettempdir()) / "iptv-guide-cache"))
     a = ap.parse_args()
     cfg = json.loads(Path(a.map).read_text(encoding="utf-8"))
+    auto = Path(a.map).with_name("auto_map.json")
+    if auto.exists():
+        extra = json.loads(auto.read_text(encoding="utf-8"))
+        for part in ("channels", "placeholders"):
+            cfg[part] = {**extra[part], **cfg.get(part, {})}
+    if a.only and Path(a.only).exists():
+        only = set(json.loads(Path(a.only).read_text(encoding="utf-8")))
+        for part in ("channels", "placeholders"):
+            cfg[part] = {k: v for k, v in cfg.get(part, {}).items() if k in only}
     cache = Path(a.cache)
     cache.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc)
@@ -208,8 +223,8 @@ def main():
         wanted.setdefault(src, set()).add(c["channel"])
         wanted.setdefault(c["against"][0], set()).add(c["against"][1])
     with ThreadPoolExecutor(6) as ex:
-        files = dict(ex.map(download, [(s, u["url"] if isinstance(u, dict) else u, cache)
-                                    for s, u in cfg["sources"].items()]))
+        files = dict(ex.map(download, [(s, fill_url(u["url"] if isinstance(u, dict) else u, wanted[s], now), cache)
+                                    for s, u in cfg["sources"].items() if s in wanted]))
     formats = {s: u["format"] for s, u in cfg["sources"].items() if isinstance(u, dict)}
     # spare hours on each side, for time-shifted channels and sources
     pad = timedelta(hours=4)
