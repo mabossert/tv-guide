@@ -20,7 +20,27 @@
   "oe_senegal": "https://www.open-epg.com/files/senegal.xml.gz",
   "oe_switzerland": "https://www.open-epg.com/files/switzerland.xml.gz",
   "oe_uae": "https://www.open-epg.com/files/uae.xml.gz",
-  "xmltvfr_all": "https://xmltvfr.fr/xmltv/xmltv.xml.gz"
+  "xmltvfr_all": "https://xmltvfr.fr/xmltv/xmltv.xml.gz",
+  "ie_il": "https://iptv-epg.org/files/epg-il.xml.gz",
+  "ie_fr": "https://iptv-epg.org/files/epg-fr.xml.gz",
+  "tma": "https://epg.tmacaraibes.com/Epg/xmltv.xml",
+  "rtjva": "https://fs-pgtv.rtjva.com/app/c/radio-television-jesus-vous-aime/grille.xml",
+  "zenith": {
+   "format": "ics",
+   "url": "https://api.znth.tv/api/programme.ics"
+  },
+  "gmd": {
+   "format": "daily",
+   "url": "https://srv1964792.hstgr.cloud/tv/programme.json"
+  },
+  "blue": {
+   "format": "blue",
+   "url": "https://services.sg101.prd.sctv.ch/catalog/tv/channels/list/(ids=1673,616;start={day+0:%Y%m%d}0000;end={day+3:%Y%m%d}0000;level=normal)"
+  },
+  "shahid": {
+   "format": "shahid",
+   "url": "https://api2.shahid.net/proxy/v2.1/shahid-epg-api/?csvChannelIds=1003218&from={day+0:%Y-%m-%d}T00:00:00.000Z&to={day+3:%Y-%m-%d}T23:59:59.999Z&country=SA&language=ar&Accept-Language=ar"
+  }
  },
  "clock_checks": {
   "oe_egypt": {
@@ -81,6 +101,10 @@
   "Africa24Sport.fr@SD": {
    "source": "oe_senegal",
    "channel": "AFRICA24SPORT.sn"
+  },
+  "AlArabiyaBusiness.ae@SD": {
+   "source": "shahid",
+   "channel": "1003218"
   },
   "AlArabyTV.qa@SD": {
    "source": "oe_saudiarabia",
@@ -378,6 +402,10 @@
    "source": "oe_canada",
    "channel": "EWTNC.ca"
   },
+  "ElWatania1.tn@SD": {
+   "source": "blue",
+   "channel": "1673"
+  },
   "EmotionL.fr@SD": {
    "source": "es_RAKUTEN1",
    "channel": "FR:.Emotion`L.be"
@@ -429,6 +457,10 @@
   "FrequenceNovelas.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "FrequenceNovelas.fr"
+  },
+  "GMDTV.gn@SD": {
+   "source": "gmd",
+   "channel": "main"
   },
   "Gulli.fr@SD": {
    "source": "xmltvfr_all",
@@ -558,6 +590,10 @@
    "source": "oe_senegal",
    "channel": "MTVLEBANON.sn"
   },
+  "Makan33.il@SD": {
+   "source": "ie_il",
+   "channel": "makan33.il"
+  },
   "Mangas.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "Mangas.fr"
@@ -617,6 +653,10 @@
   "NicktoonsArabia.ae@SD": {
    "source": "oe_saudiarabia",
    "channel": "NickToonsEn.sa"
+  },
+  "Noursat.lb@SD": {
+   "source": "ie_fr",
+   "channel": "noursat.fr"
   },
   "OmanSportsTV.om@SD": {
    "source": "oe_saudiarabia",
@@ -730,6 +770,10 @@
    "source": "xmltvfr_all",
    "channel": "Numero23.fr"
   },
+  "RTJVA.tg@SD": {
+   "source": "rtjva",
+   "channel": "radio-television-jesus-vous-aime.fs-pgtv"
+  },
   "RTL9.lu@SD": {
    "source": "xmltvfr_all",
    "channel": "RTL9.fr"
@@ -830,6 +874,10 @@
    "source": "xmltvfr_all",
    "channel": "NT1.fr"
   },
+  "TMA.gp@SD": {
+   "source": "tma",
+   "channel": "TMA.gp@SD"
+  },
   "TMC.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "TMC.fr"
@@ -918,6 +966,10 @@
    "source": "xmltvfr_all",
    "channel": "TRACEAyiti.fr"
   },
+  "TraceCaribbean.fr@SD": {
+   "source": "blue",
+   "channel": "616"
+  },
   "TraceGospel.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "TraceGospel.fr"
@@ -1001,6 +1053,2264 @@
   "i24NEWSFrench.il@SD": {
    "source": "es_IL1",
    "channel": "i24NEWS.FRENCH.il"
+  },
+  "zenith.fr@HD": {
+   "source": "zenith",
+   "channel": "main"
+  }
+ },
+ "placeholders": {
+  "2M.ma@SD": {
+   "name": "2M",
+   "about": "General TV · Morocco"
+  },
+  "2MMonde.ma@Plus1": {
+   "name": "2M Monde +1",
+   "about": "General TV · Morocco"
+  },
+  "2MMonde.ma@SD": {
+   "name": "2M Monde",
+   "about": "General TV · Morocco"
+  },
+  "316Channel.sa@SD": {
+   "name": "3.16 Channel",
+   "about": "Christian TV · Saudi Arabia"
+  },
+  "3ABNFrench.us@SD": {
+   "name": "3ABN French",
+   "about": "Christian TV · United States"
+  },
+  "6ter.fr@SD": {
+   "name": "6ter",
+   "about": "Entertainment · France"
+  },
+  "7Info.ci@SD": {
+   "name": "7 Info",
+   "about": "News · Côte d'Ivoire"
+  },
+  "A2iMusic.sn@SD": {
+   "name": "A2i Music",
+   "about": "Music · Senegal"
+  },
+  "A2iReligion.sn@SD": {
+   "name": "A2i Religion",
+   "about": "Islamic TV · Senegal"
+  },
+  "A2iTV.it@SD": {
+   "name": "A2i TV",
+   "about": "General TV · Italy"
+  },
+  "AB1.fr@SD": {
+   "name": "AB1",
+   "about": "Entertainment · France"
+  },
+  "ABNsat.iq@SD": {
+   "name": "ABNsat",
+   "about": "Christian TV · Iraq"
+  },
+  "ACTV.be@SD": {
+   "name": "ACTV",
+   "about": "General TV · Belgium"
+  },
+  "ADNTVPlus.fr@SD": {
+   "name": "ADN TV+",
+   "about": "Kids · France"
+  },
+  "AL24News.dz@SD": {
+   "name": "AL24 News",
+   "about": "News · Algeria"
+  },
+  "ALWifakNewsTV.lb@SD": {
+   "name": "ALWifak News TV",
+   "about": "News · Lebanon"
+  },
+  "ATVSat.us@SD": {
+   "name": "ATVSat",
+   "about": "Christian TV · United States"
+  },
+  "Action.fr@SD": {
+   "name": "Action",
+   "about": "Movies · France"
+  },
+  "AfghanistanInternational.uk@SD": {
+   "name": "Afghanistan International",
+   "about": "News · United Kingdom"
+  },
+  "Africa24.fr@SD": {
+   "name": "Africa 24",
+   "about": "News · France"
+  },
+  "Africa24Sport.fr@SD": {
+   "name": "Africa 24 Sport",
+   "about": "Sports · France"
+  },
+  "AfricanewsFrench.fr@SD": {
+   "name": "Africanews French",
+   "about": "News · France"
+  },
+  "AfrikInfoTV.gn@SD": {
+   "name": "Afrik Info TV",
+   "about": "News · Guinea"
+  },
+  "AfrocultureTV.ci@SD": {
+   "name": "Afroculture TV",
+   "about": "Culture · Côte d'Ivoire"
+  },
+  "AfroturkTV.tr@SD": {
+   "name": "Afroturk TV",
+   "about": "General TV · Turkiye"
+  },
+  "AghaniAghaniTV.lb@SD": {
+   "name": "Aghani Aghani TV",
+   "about": "Music · Lebanon"
+  },
+  "AghapyTV.eg@SD": {
+   "name": "Aghapy TV",
+   "about": "Christian TV · Egypt"
+  },
+  "AhlouSunnahTV.sn@SD": {
+   "name": "Ahlou Sunnah TV",
+   "about": "Islamic TV · Senegal"
+  },
+  "AirConnectTV.fr@SD": {
+   "name": "Air Connect TV",
+   "about": "Music · France"
+  },
+  "AjyalTV.ps@SD": {
+   "name": "Ajyal TV",
+   "about": "General TV · Palestine"
+  },
+  "AlAimmaTV.iq@SD": {
+   "name": "Al-Aimma TV",
+   "about": "Islamic TV · Iraq"
+  },
+  "AlAlamAlYawm.sa@SD": {
+   "name": "Al Alam Al Yawm",
+   "about": "News · Saudi Arabia"
+  },
+  "AlArabiyaBusiness.ae@SD": {
+   "name": "Al Arabiya Business",
+   "about": "News · United Arab Emirates"
+  },
+  "AlArabiyaPrograms.ae@SD": {
+   "name": "Al Arabiya Programs",
+   "about": "News · United Arab Emirates"
+  },
+  "AlArabyTV.qa@SD": {
+   "name": "Al Araby TV",
+   "about": "News · Qatar"
+  },
+  "AlArabyTV2.qa@SD": {
+   "name": "Al Araby TV 2",
+   "about": "News · Qatar"
+  },
+  "AlEkhbariya.sa@SD": {
+   "name": "Al Ekhbariya",
+   "about": "News · Saudi Arabia"
+  },
+  "AlFadyTV.us@SD": {
+   "name": "Al-Fady TV",
+   "about": "Christian TV · United States"
+  },
+  "AlGhadTV.eg@SD": {
+   "name": "Al Ghad TV",
+   "about": "News · Egypt"
+  },
+  "AlHadath.sa@SD": {
+   "name": "Al Arabiya Al Hadath",
+   "about": "News · Saudi Arabia"
+  },
+  "AlHayatTV.us@SD": {
+   "name": "Al Hayat TV",
+   "about": "Christian TV · United States"
+  },
+  "AlHiwarTV.uk@SD": {
+   "name": "Alhiwar TV",
+   "about": "Education · United Kingdom"
+  },
+  "AlHorreyaTV.us@SD": {
+   "name": "Al Horreya TV",
+   "about": "Christian TV · United States"
+  },
+  "AlImanTV.lb@SD": {
+   "name": "Aliman TV",
+   "about": "Islamic TV · Lebanon"
+  },
+  "AlIraqia.iq@SD": {
+   "name": "Al Iraqia",
+   "about": "General TV · Iraq"
+  },
+  "AlIraqiaNews.iq@SD": {
+   "name": "Al Iraqia News",
+   "about": "News · Iraq"
+  },
+  "AlIraqiaSport.iq@SD": {
+   "name": "Al Iraqia Sport",
+   "about": "Sports · Iraq"
+  },
+  "AlJadeed.lb@SD": {
+   "name": "Al Jadeed",
+   "about": "General TV · Lebanon"
+  },
+  "AlJazeera.qa@Arabic": {
+   "name": "Al Jazeera",
+   "about": "News · Qatar"
+  },
+  "AlJazeera2.qa@HD": {
+   "name": "Al Jazeera 2",
+   "about": "News · Qatar"
+  },
+  "AlJazeeraMubasher.qa@SD": {
+   "name": "Al Jazeera Mubasher",
+   "about": "News · Qatar"
+  },
+  "AlJazeeraMubasher24.qa@SD": {
+   "name": "Al Jazeera Mubasher 24",
+   "about": "News · Qatar"
+  },
+  "AlJazeeraMubasherBroadcast2.qa@SD": {
+   "name": "Al Jazeera Mubasher Broadcast 2",
+   "about": "News · Qatar"
+  },
+  "AlMaarefTV.qa@SD": {
+   "name": "Al Maaref TV",
+   "about": "Islamic TV · Qatar"
+  },
+  "AlMadina.ps@SD": {
+   "name": "Al Madina",
+   "about": "General TV · Palestine"
+  },
+  "AlManar.lb@SD": {
+   "name": "Al Manar",
+   "about": "News · Lebanon"
+  },
+  "AlMasarTV.ly@SD": {
+   "name": "Al Masar TV",
+   "about": "News · Libya"
+  },
+  "AlMashhad.ae@SD": {
+   "name": "Al Mashhad",
+   "about": "News · United Arab Emirates"
+  },
+  "AlMasirah.ye@SD": {
+   "name": "Al Masirah",
+   "about": "News · Yemen"
+  },
+  "AlMayadeenTV.lb@SD": {
+   "name": "Al Mayadeen",
+   "about": "News · Lebanon"
+  },
+  "AlNajahNews.ps@SD": {
+   "name": "Al Najah News",
+   "about": "News · Palestine"
+  },
+  "AlQamarTV.ae@SD": {
+   "name": "Al Qamar TV",
+   "about": "General TV · United Arab Emirates"
+  },
+  "AlQuranAlKareemTV.sa@SD": {
+   "name": "Al Quran Al Kareem TV",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "AlRasheedTV.iq@SD": {
+   "name": "Al Rasheed TV",
+   "about": "General TV · Iraq"
+  },
+  "AlRayyanOldTV.qa@SD": {
+   "name": "Al Rayyan Al Qadeem",
+   "about": "General TV · Qatar"
+  },
+  "AlRayyanTV.qa@SD": {
+   "name": "Al Rayyan",
+   "about": "General TV · Qatar"
+  },
+  "AlRiyadhRadio.sa@SD": {
+   "name": "Al Riyadh Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "AlSahatTV.ye@SD": {
+   "name": "Al-Sahat TV",
+   "about": "Islamic TV · Yemen"
+  },
+  "AlSaudiya.sa@SD": {
+   "name": "Al Saudiya",
+   "about": "General TV · Saudi Arabia"
+  },
+  "AlShallalTV.ae@SD": {
+   "name": "Al Shallal TV",
+   "about": "General TV · United Arab Emirates"
+  },
+  "AlSharqiya.iq@SD": {
+   "name": "Al Sharqiya",
+   "about": "General TV · Iraq"
+  },
+  "AlSharqiyaMinKabla.ae@SD": {
+   "name": "Al Sharqiya Min Kabla",
+   "about": "General TV · United Arab Emirates"
+  },
+  "AlSharqiyaNews.iq@SD": {
+   "name": "Al Sharqiya News",
+   "about": "News · Iraq"
+  },
+  "AlSunnahAlNabawiyahTV.sa@SD": {
+   "name": "Al Sunnah Al Nabawiyah TV",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "AlWilayah.ir@SD": {
+   "name": "Al Wilayah",
+   "about": "Islamic TV · Iran"
+  },
+  "AlWoustaTV.ae@SD": {
+   "name": "Al Wousta TV",
+   "about": "General TV · United Arab Emirates"
+  },
+  "AlYaumTV.ae@SD": {
+   "name": "Al Yaum TV",
+   "about": "News · United Arab Emirates"
+  },
+  "AlabbassiaTV.iq@HD": {
+   "name": "Alabbassia TV",
+   "about": "Islamic TV · Iraq"
+  },
+  "AlalamNewsChannelSyria.sy@SD": {
+   "name": "Alalam News Channel Syria",
+   "about": "News · Syria"
+  },
+  "Alarabiya.ae@SD": {
+   "name": "Al Arabiya",
+   "about": "News · United Arab Emirates"
+  },
+  "AlawlaTV.iq@SD": {
+   "name": "Alawla TV",
+   "about": "General TV · Iraq"
+  },
+  "AlerteaMalibu.us@France": {
+   "name": "Alerte à Malibu",
+   "about": "Series · United States"
+  },
+  "AlfathSonnahTV.eg@SD": {
+   "name": "Alfath Sonnah TV",
+   "about": "Islamic TV · Egypt"
+  },
+  "AlghadeerTV.iq@SD": {
+   "name": "Alghadeer TV",
+   "about": "News · Iraq"
+  },
+  "AlhaqeqaAldawlia.jo@SD": {
+   "name": "Alhaqeqa Aldawlia",
+   "about": "News · Jordan"
+  },
+  "AlikhbariaSyria.sy@SD": {
+   "name": "Alikhbaria Syria",
+   "about": "News · Syria"
+  },
+  "AlistiqamaTV.om@SD": {
+   "name": "Alistiqama TV",
+   "about": "Islamic TV · Oman"
+  },
+  "AlkalemaTV.us@SD": {
+   "name": "Alkalema TV",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVAustralia.us@SD": {
+   "name": "Alkarma TV Australia",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVFamily.us@SD": {
+   "name": "Alkarma TV Family",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVMiddleEast.us@SD": {
+   "name": "Alkarma TV Middle East",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVNorthAmericaCanada.us@SD": {
+   "name": "Alkarma TV North America & Canada",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVPraise.us@SD": {
+   "name": "Alkarma TV Praise",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVTalmazaDiscipleship.us@SD": {
+   "name": "Alkarma TV Talmaza (Discipleship)",
+   "about": "Christian TV · United States"
+  },
+  "AlkarmaTVYouthEnglish.us@SD": {
+   "name": "Alkarma TV Youth & English",
+   "about": "Christian TV · United States"
+  },
+  "AlkhuzamaRadio.sa@SD": {
+   "name": "Alkhuzama Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "AlmagdTVMiddleEast.us@SD": {
+   "name": "Almagd TV Middle East",
+   "about": "Islamic TV · United States"
+  },
+  "AlmagdTVNorthAmerica.us@SD": {
+   "name": "Almagd TV North America",
+   "about": "Islamic TV · United States"
+  },
+  "AlmahriahTV.tr@SD": {
+   "name": "Almahriah TV",
+   "about": "News · Turkiye"
+  },
+  "AlpedHuezTV.fr@SD": {
+   "name": "Alpe d’Huez TV",
+   "about": "General TV · France"
+  },
+  "Alquran.iq@SD": {
+   "name": "Alquran",
+   "about": "Islamic TV · Iraq"
+  },
+  "AltaghierTV.jo@SD": {
+   "name": "Altaghier TV",
+   "about": "News · Jordan"
+  },
+  "AmouYazidTV.dz@SD": {
+   "name": "Amou Yazid TV",
+   "about": "Kids · Algeria"
+  },
+  "AnimationVideoPhotoWebTV.fr@HD": {
+   "name": "AnimationVideoPhoto WebTV",
+   "about": "Music · France"
+  },
+  "Animaux.fr@SD": {
+   "name": "Animaux",
+   "about": "Education · France"
+  },
+  "AntenneReunion.fr@SD": {
+   "name": "Antenne Réunion",
+   "about": "General TV · France"
+  },
+  "ArirangTV.kr@World": {
+   "name": "Arirang TV World",
+   "about": "News · South Korea"
+  },
+  "Arryadia.ma@SD": {
+   "name": "Arryadia",
+   "about": "Sports · Morocco"
+  },
+  "AsharqDocumentary.sa@SD": {
+   "name": "Asharq Documentary",
+   "about": "Documentaries · Saudi Arabia"
+  },
+  "AsharqNews.sa@SD": {
+   "name": "Asharq News",
+   "about": "News · Saudi Arabia"
+  },
+  "AsharqRadio.sa@SD": {
+   "name": "Asharq Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "AsilTV.ir@SD": {
+   "name": "Asil TV",
+   "about": "Islamic TV · Iran"
+  },
+  "AssiratTV.ir@SD": {
+   "name": "Assirat TV",
+   "about": "Islamic TV · Iran"
+  },
+  "AtfalMawahebTV.sa@SD": {
+   "name": "Atfal & Mawaheb TV",
+   "about": "Kids · Saudi Arabia"
+  },
+  "Automotolachaine.fr@SD": {
+   "name": "Automoto la chaine",
+   "about": "Motoring · France"
+  },
+  "BAMTV.be@SD": {
+   "name": "BAM-TV",
+   "about": "Culture · Belgium"
+  },
+  "BBCArabic.uk@SD": {
+   "name": "BBC Arabic",
+   "about": "News · United Kingdom"
+  },
+  "BFM2.fr@HD": {
+   "name": "BFM2",
+   "about": "News · France"
+  },
+  "BFMAlsace.fr@SD": {
+   "name": "BFM Alsace",
+   "about": "General TV · France"
+  },
+  "BFMBusiness.fr@SD": {
+   "name": "BFM Business",
+   "about": "News · France"
+  },
+  "BFMCotedAzur.fr@SD": {
+   "name": "BFM Nice Côte d'Azur",
+   "about": "News · France"
+  },
+  "BFMDICIAlpesduSud.fr@SD": {
+   "name": "BFM DICI Alpes du Sud",
+   "about": "News · France"
+  },
+  "BFMDICIHauteProvence.fr@SD": {
+   "name": "BFM DICI Haute-Provence",
+   "about": "News · France"
+  },
+  "BFMGrandLille.fr@SD": {
+   "name": "BFM Grand Lille",
+   "about": "News · France"
+  },
+  "BFMGrandLittoral.fr@SD": {
+   "name": "BFM Grand Littoral",
+   "about": "News · France"
+  },
+  "BFMLyon.fr@SD": {
+   "name": "BFM Lyon",
+   "about": "News · France"
+  },
+  "BFMMarseille.fr@SD": {
+   "name": "BFM Marseille",
+   "about": "News · France"
+  },
+  "BFMNormandie.fr@SD": {
+   "name": "BFM Normandie",
+   "about": "News · France"
+  },
+  "BFMTV.fr@SD": {
+   "name": "BFM TV",
+   "about": "News · France"
+  },
+  "BFMTechCo.fr@SD": {
+   "name": "BFM Tech & Co",
+   "about": "Science · France"
+  },
+  "BFMVar.fr@SD": {
+   "name": "BFM Toulon Var",
+   "about": "News · France"
+  },
+  "BIPTV.fr@SD": {
+   "name": "Bip TV",
+   "about": "General TV · France"
+  },
+  "BPXTVRadio.us@SD": {
+   "name": "BPX TV Radio",
+   "about": "Music · United States"
+  },
+  "BX1.be@SD": {
+   "name": "BX1",
+   "about": "General TV · Belgium"
+  },
+  "BabyFirst.us@US": {
+   "name": "BabyFirst",
+   "about": "Kids · United States"
+  },
+  "BahrainSports1.bh@SD": {
+   "name": "Bahrain Sports 1",
+   "about": "Sports · Bahrain"
+  },
+  "BarakaTelevision.cd@SD": {
+   "name": "Baraka Television",
+   "about": "News · DR Congo"
+  },
+  "BeitolAbbasTVChannel.iq@SD": {
+   "name": "BeitolAbbas TV Channel",
+   "about": "Islamic TV · Iraq"
+  },
+  "BenieTV.ci@SD": {
+   "name": "Benie TV",
+   "about": "Christian TV · Côte d'Ivoire"
+  },
+  "BeninTVJunior.bj@SD": {
+   "name": "Benin TV Junior",
+   "about": "Kids · Benin"
+  },
+  "BeninWebTV.bj@SD": {
+   "name": "Bénin Web TV",
+   "about": "News · Benin"
+  },
+  "Bobleponge.us@CA": {
+   "name": "Bob l'éponge",
+   "about": "Kids · United States"
+  },
+  "Boomerang.fr@HD": {
+   "name": "Boomerang HD",
+   "about": "Kids · France"
+  },
+  "Bouke.be@SD": {
+   "name": "Bouke",
+   "about": "General TV · Belgium"
+  },
+  "BrionnaisTV.fr@SD": {
+   "name": "Brionnais TV",
+   "about": "General TV · France"
+  },
+  "CAM10TV.cm@SD": {
+   "name": "CAM 10 TV",
+   "about": "General TV · Cameroon"
+  },
+  "CGTNArabic.cn@SD": {
+   "name": "CGTN Arabic",
+   "about": "News · China"
+  },
+  "CGTNFrench.cn@SD": {
+   "name": "CGTN French",
+   "about": "News · China"
+  },
+  "CNBCArabiya.ae@SD": {
+   "name": "CNBC Arabiya",
+   "about": "News · United Arab Emirates"
+  },
+  "CNEWSPRIME.fr@HD": {
+   "name": "CNEWS PRIME",
+   "about": "News · France"
+  },
+  "CNews.fr@SD": {
+   "name": "CNews",
+   "about": "News · France"
+  },
+  "CRTVNews.cm@SD": {
+   "name": "CRTV News",
+   "about": "News · Cameroon"
+  },
+  "CRTVSportsandEntertainment.cm@SD": {
+   "name": "CRTV Sports and Entertainment",
+   "about": "Sports · Cameroon"
+  },
+  "CStar.fr@SD": {
+   "name": "C Star",
+   "about": "Entertainment · France"
+  },
+  "Caillou.fr@SD": {
+   "name": "Caillou",
+   "about": "Kids · France"
+  },
+  "Canaf54TV.uk@SD": {
+   "name": "Canaf54 TV",
+   "about": "General TV · United Kingdom"
+  },
+  "Canal32.fr@SD": {
+   "name": "Canal 32",
+   "about": "General TV · France"
+  },
+  "CanalJ.fr@SD": {
+   "name": "Canal J",
+   "about": "Kids · France"
+  },
+  "CannesLerinsTV.fr@SD": {
+   "name": "Cannes Lérins TV",
+   "about": "General TV · France"
+  },
+  "Carac1.ch@SD": {
+   "name": "Carac 1",
+   "about": "Entertainment · Switzerland"
+  },
+  "Carac2.ch@SD": {
+   "name": "Carac 2",
+   "about": "Entertainment · Switzerland"
+  },
+  "Carac3.ch@SD": {
+   "name": "Carac 3",
+   "about": "Entertainment · Switzerland"
+  },
+  "Carac4.ch@SD": {
+   "name": "Carac 4",
+   "about": "Entertainment · Switzerland"
+  },
+  "Carac5.ch@SD": {
+   "name": "Carac 5",
+   "about": "Entertainment · Switzerland"
+  },
+  "CaviTV.gn@SD": {
+   "name": "Cavi TV",
+   "about": "General TV · Guinea"
+  },
+  "Ch4TeenDocumentary.kw@SD": {
+   "name": "Ch4Teen Documentary",
+   "about": "Christian TV · Kuwait"
+  },
+  "ChadaTV.ma@SD": {
+   "name": "Chada TV",
+   "about": "General TV · Morocco"
+  },
+  "ChampionTV.ci@SD": {
+   "name": "Champion TV",
+   "about": "Business news · Côte d'Ivoire"
+  },
+  "ChandelTV.tg@SD": {
+   "name": "Chandel TV",
+   "about": "Entertainment · Togo"
+  },
+  "CharityTV.lb@SD": {
+   "name": "Charity TV",
+   "about": "Christian TV · Lebanon"
+  },
+  "ChassePeche.fr@SD": {
+   "name": "Chasse & Peche",
+   "about": "Outdoors · France"
+  },
+  "ChineMerveille.cn@SD": {
+   "name": "Chine Merveille",
+   "about": "Culture · China"
+  },
+  "Cine666byPlutoTV.de@FR": {
+   "name": "Ciné 666 by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineActionbyPlutoTV.de@FR": {
+   "name": "Ciné Action by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineCatastrophebyPlutoTV.de@FR": {
+   "name": "Ciné Catastrophe by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineHorreurbyPlutoTV.de@FR": {
+   "name": "Ciné Horreur by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineNanar.fr@SD": {
+   "name": "Zylo Ciné Nanar",
+   "about": "Movies · France"
+  },
+  "CinePlusClassic.fr@SD": {
+   "name": "Cine+ Classic",
+   "about": "Movies · France"
+  },
+  "CineRetrobyPlutoTV.de@FR": {
+   "name": "Ciné Rétro by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineRomancebyPlutoTV.de@FR": {
+   "name": "Ciné Romance by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineSciFibyPlutoTV.de@FR": {
+   "name": "Ciné Sci-Fi by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineThrillersbyPlutoTV.de@FR": {
+   "name": "Ciné Thrillers by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CineWestern.fr@SD": {
+   "name": "Zylo Ciné Western",
+   "about": "Movies · France"
+  },
+  "CineWesternbyPlutoTV.de@FR": {
+   "name": "Ciné Western by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CinebyPlutoTV.de@FR": {
+   "name": "Ciné by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CinedAsiebyPlutoTV.de@FR": {
+   "name": "Ciné d'Asie by Pluto TV",
+   "about": "Movies · Germany"
+  },
+  "CloseUpChina.cn@SD": {
+   "name": "Close-Up China",
+   "about": "Culture · China"
+  },
+  "ComedyCentral.fr@SD": {
+   "name": "Comedy Central",
+   "about": "Comedy · France"
+  },
+  "CopticTV.eg@SD": {
+   "name": "Coptic TV",
+   "about": "Christian TV · Egypt"
+  },
+  "CrimeDistrict.fr@SD": {
+   "name": "Crime District",
+   "about": "Series · France"
+  },
+  "DBMTV.fr@SD": {
+   "name": "DBM TV",
+   "about": "Music · France"
+  },
+  "DW.de@Arabic": {
+   "name": "DW Arabic",
+   "about": "News · Germany"
+  },
+  "DaabaaruTV.bj@SD": {
+   "name": "Daabaaru TV",
+   "about": "General TV · Benin"
+  },
+  "DetectiveConan.us@France": {
+   "name": "Detective Conan France",
+   "about": "Kids · United States"
+  },
+  "Diaspora24.sn@SD": {
+   "name": "Diaspora 24",
+   "about": "General TV · Senegal"
+  },
+  "DigitalChannel.bj@SD": {
+   "name": "Digital Channel",
+   "about": "General TV · Benin"
+  },
+  "DijlahTV.iq@SD": {
+   "name": "Dijlah TV",
+   "about": "News · Iraq"
+  },
+  "DossiersFBI.us@France": {
+   "name": "Dossiers FBI",
+   "about": "Documentaries · United States"
+  },
+  "DreamChannel.cm@SD": {
+   "name": "Dream Channel",
+   "about": "Culture · Cameroon"
+  },
+  "ERiTV1.er@SD": {
+   "name": "ERi-TV 1",
+   "about": "General TV · Eritrea"
+  },
+  "ETV.gp@SD": {
+   "name": "ETV",
+   "about": "General TV · Guadeloupe"
+  },
+  "EVITV.cd@SD": {
+   "name": "EVI TV",
+   "about": "Entertainment · DR Congo"
+  },
+  "EWTN.us@Canada": {
+   "name": "EWTN Canada",
+   "about": "Christian TV · United States"
+  },
+  "EbS.be@SD": {
+   "name": "EBS",
+   "about": "Parliament · Belgium"
+  },
+  "EbSPlus.be@SD": {
+   "name": "EBS Plus",
+   "about": "Parliament · Belgium"
+  },
+  "EdenTV.bj@SD": {
+   "name": "Eden TV",
+   "about": "General TV · Benin"
+  },
+  "ElRadio9090FM.eg@SD": {
+   "name": "El Radio 9090 FM",
+   "about": "Radio · Egypt"
+  },
+  "ElWatania1.tn@SD": {
+   "name": "El Watania 1",
+   "about": "General TV · Tunisia"
+  },
+  "ElWatania2.tn@SD": {
+   "name": "El Watania 2",
+   "about": "General TV · Tunisia"
+  },
+  "ElbesharaGTV.us@SD": {
+   "name": "Elbeshara GTV",
+   "about": "Christian TV · United States"
+  },
+  "ElsharqTV.tr@SD": {
+   "name": "Elsharq TV",
+   "about": "General TV · Turkiye"
+  },
+  "ElyssaTV.tn@HD": {
+   "name": "Elyssa TV",
+   "about": "News · Tunisia"
+  },
+  "EmotionL.fr@SD": {
+   "name": "Zylo Emotion' L",
+   "about": "Movies · France"
+  },
+  "Equidia.fr@SD": {
+   "name": "Equidia",
+   "about": "Sports · France"
+  },
+  "Esaie45Tele.cg@SD": {
+   "name": "Esaie 45 Tele",
+   "about": "Christian TV · Republic of the Congo"
+  },
+  "EspoirTV.cd@SD": {
+   "name": "Espoir TV",
+   "about": "General TV · DR Congo"
+  },
+  "EuronewsFrench.fr@SD": {
+   "name": "Euronews French",
+   "about": "News · France"
+  },
+  "Europe1TV.fr@HD": {
+   "name": "Europe 1 TV",
+   "about": "News · France"
+  },
+  "EvandisGospelTV.fr@SD": {
+   "name": "Evandis Gospel TV",
+   "about": "Christian TV · France"
+  },
+  "FIFAPlus.uk@French": {
+   "name": "FIFA+ French",
+   "about": "Sports · United Kingdom"
+  },
+  "FUSIONTV.mq@SD": {
+   "name": "FUSION TV",
+   "about": "Music · Martinique"
+  },
+  "FalastiniTV.ps@SD": {
+   "name": "Falastini TV",
+   "about": "Music · Palestine"
+  },
+  "FashionTV.ru@SD": {
+   "name": "FashionTV",
+   "about": "Lifestyle · Russia"
+  },
+  "FashionTVParisLOriginal.fr@SD": {
+   "name": "FashionTV Paris L'Original",
+   "about": "Lifestyle · France"
+  },
+  "FilinfoTV.bf@SD": {
+   "name": "Filinfo TV",
+   "about": "News · Burkina Faso"
+  },
+  "ForYouTV.cm@SD": {
+   "name": "For You TV",
+   "about": "News · Cameroon"
+  },
+  "France2.fr@SD": {
+   "name": "France 2",
+   "about": "General TV · France"
+  },
+  "France24.fr@Arabic": {
+   "name": "France 24 Arabic",
+   "about": "News · France"
+  },
+  "France3.fr@CotedAzur": {
+   "name": "France 3 Cote d'Azur",
+   "about": "General TV · France"
+  },
+  "France3.fr@National": {
+   "name": "France 3",
+   "about": "General TV · France"
+  },
+  "France4.fr@SD": {
+   "name": "France 4",
+   "about": "Kids · France"
+  },
+  "France5.fr@SD": {
+   "name": "France 5",
+   "about": "General TV · France"
+  },
+  "Franceinfo.fr@SD": {
+   "name": "Franceinfo",
+   "about": "News · France"
+  },
+  "FreeTVMoviesFeelGood.il@SD": {
+   "name": "FreeTV Movies Feel Good",
+   "about": "Movies · Israel"
+  },
+  "FrequenceNovelas.fr@SD": {
+   "name": "Zylo Fréquence Novelas",
+   "about": "Series · France"
+  },
+  "FunVision.be@SD": {
+   "name": "Fun Vision",
+   "about": "Music · Belgium"
+  },
+  "GMDTV.gn@SD": {
+   "name": "GMD TV",
+   "about": "General TV · Guinea"
+  },
+  "GMSTV.sn@SD": {
+   "name": "GMS TV",
+   "about": "General TV · Senegal"
+  },
+  "GenerationsTV.fr@SD": {
+   "name": "Generations TV",
+   "about": "General TV · France"
+  },
+  "Gong.fr@SD": {
+   "name": "Gong",
+   "about": "Kids · France"
+  },
+  "Gulli.fr@SD": {
+   "name": "Gulli",
+   "about": "Kids · France"
+  },
+  "HANDICAPTV.fr@SD": {
+   "name": "HANDICAP TV France",
+   "about": "Lifestyle · France"
+  },
+  "HMIPROMZNEWS.us@SD": {
+   "name": "HMI PROMZ NEWS",
+   "about": "Music · United States"
+  },
+  "HaitiNewsChannel.ht@SD": {
+   "name": "Haiti News Channel",
+   "about": "News · Haiti"
+  },
+  "HalaLondon.uk@SD": {
+   "name": "Hala London",
+   "about": "General TV · United Kingdom"
+  },
+  "HalaTV.il@SD": {
+   "name": "Hala TV",
+   "about": "General TV · Israel"
+  },
+  "HalabTodayTV.sy@SD": {
+   "name": "Halab Today TV",
+   "about": "News · Syria"
+  },
+  "Heleneetlesgarcons.us@France": {
+   "name": "Hélène et les garçons",
+   "about": "Series · United States"
+  },
+  "HistoireTV.fr@SD": {
+   "name": "Histoire TV",
+   "about": "Documentaries · France"
+  },
+  "HolyQuranRadio.sa@SD": {
+   "name": "Holy Quran Radio",
+   "about": "Quran radio · Saudi Arabia"
+  },
+  "HolyQuranRadioNablus.ps@SD": {
+   "name": "Holy Quran Radio Nablus",
+   "about": "Quran radio · Palestine"
+  },
+  "IBMSoulTV.gn@SD": {
+   "name": "IBM Soul TV",
+   "about": "Movies · Guinea"
+  },
+  "ICONETV.bj@SD": {
+   "name": "ICONE TV",
+   "about": "News · Benin"
+  },
+  "INews.iq@SD": {
+   "name": "iNEWS TV",
+   "about": "News · Iraq"
+  },
+  "IciRadioCanadaTele.ca@CFHDDT": {
+   "name": "ICI Montreal",
+   "about": "General TV · Canada"
+  },
+  "IdentiteTeleCaraibes.mq@SD": {
+   "name": "Identité Télé Caraïbes",
+   "about": "Music · Martinique"
+  },
+  "InazumaEleven.us@France": {
+   "name": "Inazuma Eleven",
+   "about": "Kids · United States"
+  },
+  "InstantSaga.us@US": {
+   "name": "Instant Saga",
+   "about": "Series · United States"
+  },
+  "IntoCrime.fr@SD": {
+   "name": "Zylo Into Crime",
+   "about": "Documentaries · France"
+  },
+  "InvestigationbyPlutoTV.de@FR": {
+   "name": "Investigation by Pluto TV",
+   "about": "Series · Germany"
+  },
+  "IqraaAfricaEurope.sa@SD": {
+   "name": "Iqraa Africa & Europe",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "IqraaArabic.sa@SD": {
+   "name": "Iqraa Arabic",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "IqraaQuran.sa@SD": {
+   "name": "Iqraa Quran",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "IraqFuture.iq@SD": {
+   "name": "Iraq Future",
+   "about": "General TV · Iraq"
+  },
+  "IshtarTV.iq@SD": {
+   "name": "Ishtar TV",
+   "about": "Culture · Iraq"
+  },
+  "IvoireChannel.ci@SD": {
+   "name": "Ivoire Channel",
+   "about": "Music · Côte d'Ivoire"
+  },
+  "JeddahRadio.sa@SD": {
+   "name": "Jeddah Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "JordanArchive.jo@SD": {
+   "name": "Jordan Archive",
+   "about": "General TV · Jordan"
+  },
+  "JordanComedy.jo@SD": {
+   "name": "Jordan Comedy",
+   "about": "Comedy · Jordan"
+  },
+  "JordanDrama.jo@SD": {
+   "name": "Jordan Drama",
+   "about": "General TV · Jordan"
+  },
+  "JordanKitchen.jo@SD": {
+   "name": "Jordan Kitchen",
+   "about": "Cooking · Jordan"
+  },
+  "JordanSongs.jo@SD": {
+   "name": "Jordan Songs",
+   "about": "Music · Jordan"
+  },
+  "JordanTV.jo@SD": {
+   "name": "Jordan Satellite Channel",
+   "about": "General TV · Jordan"
+  },
+  "JordanTourism.jo@SD": {
+   "name": "Jordan Tourism",
+   "about": "General TV · Jordan"
+  },
+  "KC2.rw@SD": {
+   "name": "KC2",
+   "about": "Entertainment · Rwanda"
+  },
+  "KabackTV.gn@SD": {
+   "name": "Kaback TV",
+   "about": "General TV · Guinea"
+  },
+  "KajouTV.us@SD": {
+   "name": "Kajou TV",
+   "about": "Culture · United States"
+  },
+  "KarbalaDocumentary.iq@HD": {
+   "name": "Karbala Documentary",
+   "about": "Islamic TV · Iraq"
+  },
+  "KoogiTV.eg@SD": {
+   "name": "Koogi TV",
+   "about": "Kids · Egypt"
+  },
+  "Kurdsat.iq@SD": {
+   "name": "Kurdsat",
+   "about": "Entertainment · Iraq"
+  },
+  "KurdsatNews.iq@SD": {
+   "name": "Kurdsat News",
+   "about": "News · Iraq"
+  },
+  "LBC.sa@SD": {
+   "name": "LBC",
+   "about": "General TV · Saudi Arabia"
+  },
+  "LBCInternational.lb@SD": {
+   "name": "LBC International",
+   "about": "General TV · Lebanon"
+  },
+  "LCI.fr@SD": {
+   "name": "LCI",
+   "about": "News · France"
+  },
+  "LCP.fr@SD": {
+   "name": "LCP",
+   "about": "Parliament · France"
+  },
+  "LEquipe.fr@SD": {
+   "name": "L'Equipe",
+   "about": "Sports · France"
+  },
+  "LaUne.be@SD": {
+   "name": "La Une",
+   "about": "Entertainment · Belgium"
+  },
+  "LanaTV.lb@SD": {
+   "name": "Lana TV",
+   "about": "General TV · Lebanon"
+  },
+  "LeFigaroTVIledeFrance.fr@SD": {
+   "name": "Le Figaro IDF",
+   "about": "General TV · France"
+  },
+  "LeNouveauManagerTV.bj@SD": {
+   "name": "Le Nouveau Manager TV",
+   "about": "Business news · Benin"
+  },
+  "LegislativeAssemblyofOntario.ca@SD": {
+   "name": "Ontario Parliamentary Network",
+   "about": "Parliament · Canada"
+  },
+  "Lemiracledelamour.us@France": {
+   "name": "Le miracle de l'amour",
+   "about": "Series · United States"
+  },
+  "LesAnneesfac.us@France": {
+   "name": "Les Années fac",
+   "about": "Series · United States"
+  },
+  "LesNouveauxDetectives.us@France": {
+   "name": "Les Nouveaux Detectives",
+   "about": "Series · United States"
+  },
+  "Lesfillesdacote.us@France": {
+   "name": "Les filles d'à côté",
+   "about": "Series · United States"
+  },
+  "LibyaAlWataniya.ly@SD": {
+   "name": "Libya Al Wataniya",
+   "about": "General TV · Libya"
+  },
+  "LogosTV.us@SD": {
+   "name": "Logos TV",
+   "about": "Christian TV · United States"
+  },
+  "LougaTV.sn@SD": {
+   "name": "Louga TV",
+   "about": "General TV · Senegal"
+  },
+  "LouisLaBrocante.us@France": {
+   "name": "Louis La Brocante",
+   "about": "Series · United States"
+  },
+  "LoveWorldArabic.ng@SD": {
+   "name": "LoveWorld Arabic",
+   "about": "Christian TV · Nigeria"
+  },
+  "M6.fr@HD": {
+   "name": "M6",
+   "about": "Entertainment · France"
+  },
+  "M6International.fr@SD": {
+   "name": "M6 International",
+   "about": "Entertainment · France"
+  },
+  "M6Music.fr@SD": {
+   "name": "M6 Music",
+   "about": "Music · France"
+  },
+  "MBC2.ae@SD": {
+   "name": "MBC 2",
+   "about": "Movies · United Arab Emirates"
+  },
+  "MBC3.ae@SD": {
+   "name": "MBC 3",
+   "about": "Kids · United Arab Emirates"
+  },
+  "MBCAction.ae@SD": {
+   "name": "MBC Action",
+   "about": "Entertainment · United Arab Emirates"
+  },
+  "MBCMasr.eg@SD": {
+   "name": "MBC Masr",
+   "about": "General TV · Egypt"
+  },
+  "MDL.fr@SD": {
+   "name": "MDL",
+   "about": "General TV · France"
+  },
+  "MGGTV.fr@SD": {
+   "name": "MGG TV",
+   "about": "Sports · France"
+  },
+  "MTA3AlArabia.uk@SD": {
+   "name": "MTA3 Al-Arabia",
+   "about": "Islamic TV · United Kingdom"
+  },
+  "MTA4Africa.uk@SD": {
+   "name": "MTA4 Africa",
+   "about": "Islamic TV · United Kingdom"
+  },
+  "MTA5Africa.uk@SD": {
+   "name": "MTA5 Africa",
+   "about": "Islamic TV · United Kingdom"
+  },
+  "MTV.fr@SD": {
+   "name": "MTV",
+   "about": "Music · France"
+  },
+  "MTVCLASSICS.de@FR": {
+   "name": "MTV CLASSICS",
+   "about": "Entertainment · Germany"
+  },
+  "MTVLebanon.lb@SD": {
+   "name": "MTV Lebanon",
+   "about": "General TV · Lebanon"
+  },
+  "MaanTV.ps@SD": {
+   "name": "Ma'an TV",
+   "about": "News · Palestine"
+  },
+  "MadrasFMTV.gp@SD": {
+   "name": "Madras FM TV",
+   "about": "Music · Guadeloupe"
+  },
+  "Makan33.il@SD": {
+   "name": "Makan 33",
+   "about": "News · Israel"
+  },
+  "MakkahTV.sa@SD": {
+   "name": "Makkah TV",
+   "about": "Islamic TV · Saudi Arabia"
+  },
+  "ManaEgliseOnline.pt@SD": {
+   "name": "Maná Église Online",
+   "about": "Christian TV · Portugal"
+  },
+  "Mangas.fr@SD": {
+   "name": "Mangas",
+   "about": "Kids · France"
+  },
+  "ManuChat.iq@SD": {
+   "name": "Manu Chat",
+   "about": "General TV · Iraq"
+  },
+  "MarjaeyatTVArabic.iq@SD": {
+   "name": "Marjaeyat TV Arabic",
+   "about": "Islamic TV · Iraq"
+  },
+  "MasterChefsAcademyTV.uk@HD": {
+   "name": "Master Chefs Academy TV",
+   "about": "Cooking · United Kingdom"
+  },
+  "Matele.be@SD": {
+   "name": "MaTele",
+   "about": "General TV · Belgium"
+  },
+  "MaxTV.ch@SD": {
+   "name": "MaxTV/Dieu TV",
+   "about": "Christian TV · Switzerland"
+  },
+  "Mazzika.eg@SD": {
+   "name": "Mazzika",
+   "about": "Music · Egypt"
+  },
+  "Medi1TVAfrique.ma@SD": {
+   "name": "Medi1TV Afrique",
+   "about": "News · Morocco"
+  },
+  "Medi1TVArabic.ma@SD": {
+   "name": "Medi 1 TV Arabic",
+   "about": "News · Morocco"
+  },
+  "Medi1TVMaghreb.ma@SD": {
+   "name": "Medi 1 TV Maghreb",
+   "about": "News · Morocco"
+  },
+  "MekameleenTV.tr@SD": {
+   "name": "Mekameleen TV",
+   "about": "News · Turkiye"
+  },
+  "Melody.fr@SD": {
+   "name": "Melody",
+   "about": "Music · France"
+  },
+  "MiracleChannel.se@SD": {
+   "name": "Miracle TV",
+   "about": "Christian TV · Sweden"
+  },
+  "MiracleTVPlus.ci@SD": {
+   "name": "Miracle TV+",
+   "about": "Christian TV · Côte d'Ivoire"
+  },
+  "MissionAsia.au@SD": {
+   "name": "Mission Asia",
+   "about": "Christian TV · Australia"
+  },
+  "MojTV.tr@SD": {
+   "name": "Moj TV",
+   "about": "General TV · Turkiye"
+  },
+  "MonacoInfo.mc@SD": {
+   "name": "Monaco Info",
+   "about": "News · Monaco"
+  },
+  "MontrealGreekTV.ca@SD": {
+   "name": "Montreal Greek TV",
+   "about": "Culture · Canada"
+  },
+  "MosaiqueFM.tn@SD": {
+   "name": "Mosaique FM",
+   "about": "Music · Tunisia"
+  },
+  "MrBeanAnimated.uk@FR": {
+   "name": "Banijay Mr Bean Animé",
+   "about": "Kids · United Kingdom"
+  },
+  "MusawaChannel.ps@SD": {
+   "name": "MusawaChannel",
+   "about": "General TV · Palestine"
+  },
+  "MuslimNetworkTV.us@SD": {
+   "name": "Muslim Network TV",
+   "about": "Islamic TV · United States"
+  },
+  "MyTVChannel.cm@SD": {
+   "name": "My TV Channel",
+   "about": "General TV · Cameroon"
+  },
+  "MyZenTV.fr@SD": {
+   "name": "MyZen TV",
+   "about": "General TV · France"
+  },
+  "NOVO19.fr@HD": {
+   "name": "NOVO19",
+   "about": "General TV · France"
+  },
+  "NTV.ci@SD": {
+   "name": "Blacsktream tv",
+   "about": "General TV · Côte d'Ivoire"
+  },
+  "NWEconomie.tg@SD": {
+   "name": "NW Economie",
+   "about": "Business news · Togo"
+  },
+  "NWInfo.tg@SD": {
+   "name": "NW Info FR",
+   "about": "News · Togo"
+  },
+  "NWMagazine.tg@SD": {
+   "name": "NW Magazine",
+   "about": "Entertainment · Togo"
+  },
+  "NatureTime.ca@France": {
+   "name": "Nature Time France",
+   "about": "Documentaries · Canada"
+  },
+  "NauticalChannel.it@SD": {
+   "name": "Nautical Channel",
+   "about": "Sports · Italy"
+  },
+  "NickJrArabia.ae@SD": {
+   "name": "Nick Jr. Arabia",
+   "about": "Kids · United Arab Emirates"
+  },
+  "Nickelodeon.fr@SD": {
+   "name": "Nickelodeon",
+   "about": "Kids · France"
+  },
+  "NickelodeonArabia.ae@SD": {
+   "name": "Nickelodeon Arabia",
+   "about": "Kids · United Arab Emirates"
+  },
+  "NickelodeonJunior.fr@SD": {
+   "name": "Nickelodeon Junior",
+   "about": "Kids · France"
+  },
+  "Nicktoons.fr@SD": {
+   "name": "Nicktoons",
+   "about": "Kids · France"
+  },
+  "NicktoonsArabia.ae@SD": {
+   "name": "Nicktoons Arabia",
+   "about": "Kids · United Arab Emirates"
+  },
+  "NidaeAlIslamRadio.sa@SD": {
+   "name": "Nidae AlIslam Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "NileDrama.eg@SD": {
+   "name": "Nile Drama",
+   "about": "Movies · Egypt"
+  },
+  "NogoumFMTV.eg@SD": {
+   "name": "NogoumFMTV",
+   "about": "Music · Egypt"
+  },
+  "NourAlKoddass.lb@SD": {
+   "name": "Nour Al Koddas",
+   "about": "Christian TV · Lebanon"
+  },
+  "NourAlSharq.lb@SD": {
+   "name": "Nour Al Sharq",
+   "about": "Christian TV · Lebanon"
+  },
+  "Noursat.lb@SD": {
+   "name": "NourSAT",
+   "about": "Christian TV · Lebanon"
+  },
+  "NouvelleCaledonie1ere.nc@SD": {
+   "name": "Nouvelle Caledonie 1ere",
+   "about": "General TV · New Caledonia"
+  },
+  "ORTBTV.bj@SD": {
+   "name": "ORTB TV",
+   "about": "General TV · Benin"
+  },
+  "OTV.lb@SD": {
+   "name": "OTV",
+   "about": "General TV · Lebanon"
+  },
+  "OmanSportsTV.om@SD": {
+   "name": "Oman Sports TV",
+   "about": "Sports · Oman"
+  },
+  "OmanTV.om@SD": {
+   "name": "Oman TV",
+   "about": "General TV · Oman"
+  },
+  "OmanTVCultural.om@SD": {
+   "name": "Oman Althakafia",
+   "about": "Culture · Oman"
+  },
+  "OmanTVMubashir.om@SD": {
+   "name": "Oman Mubashir",
+   "about": "News · Oman"
+  },
+  "OneFM.lb@SD": {
+   "name": "OneFM",
+   "about": "Music · Lebanon"
+  },
+  "OnePiece.us@FR": {
+   "name": "One Piece",
+   "about": "Kids · United States"
+  },
+  "OneTV.lb@SD": {
+   "name": "One TV",
+   "about": "Music · Lebanon"
+  },
+  "P2MTV.fr@SD": {
+   "name": "P2M TV",
+   "about": "Music · France"
+  },
+  "PLEXTV.cm@SD": {
+   "name": "PLEX TV",
+   "about": "Entertainment · Cameroon"
+  },
+  "PalestineAlYawm.lb@SD": {
+   "name": "Palestine Al Yawm",
+   "about": "News · Lebanon"
+  },
+  "PalestineEdu.ps@SD": {
+   "name": "Palestine Edu",
+   "about": "Education · Palestine"
+  },
+  "PalestineMubasher.ps@SD": {
+   "name": "Palestine Mubasher",
+   "about": "General TV · Palestine"
+  },
+  "PalestineSatelliteChannel.ps@SD": {
+   "name": "Palestine Satellite Channel",
+   "about": "General TV · Palestine"
+  },
+  "PanoramaFM.sa@SD": {
+   "name": "Panorama FM",
+   "about": "Radio · Saudi Arabia"
+  },
+  "ParisPremiere.fr@SD": {
+   "name": "Paris Premiere",
+   "about": "General TV · France"
+  },
+  "PlayTV.cm@SD": {
+   "name": "Play TV",
+   "about": "Music · Cameroon"
+  },
+  "PlutoTV90sClassics.de@FR": {
+   "name": "Pluto TV 90's Classics",
+   "about": "Movies · Germany"
+  },
+  "PlutoTVANIMEGO.de@FR": {
+   "name": "Pluto TV ANIME GO!",
+   "about": "Entertainment · Germany"
+  },
+  "PlutoTVAnimaux.de@FR": {
+   "name": "Pluto TV Animaux",
+   "about": "Documentaries · Germany"
+  },
+  "PlutoTVAventure.de@FR": {
+   "name": "Pluto TV Aventure",
+   "about": "Documentaries · Germany"
+  },
+  "PlutoTVBrigadeCriminelle.de@FR": {
+   "name": "Pluto TV Brigade Criminelle",
+   "about": "Series · Germany"
+  },
+  "PlutoTVComedie.de@FR": {
+   "name": "Pluto TV Comédie",
+   "about": "Comedy · Germany"
+  },
+  "PlutoTVComediesCultes.de@FR": {
+   "name": "Pluto TV Comédies Cultes",
+   "about": "Comedy · Germany"
+  },
+  "PlutoTVCuisine.de@FR": {
+   "name": "Pluto TV Cuisine",
+   "about": "Cooking · Germany"
+  },
+  "PlutoTVDating.de@FR": {
+   "name": "Pluto TV Dating",
+   "about": "Series · Germany"
+  },
+  "PlutoTVFrenchCollection.de@FR": {
+   "name": "Pluto TV French Collection",
+   "about": "Entertainment · Germany"
+  },
+  "PlutoTVHistoire.de@FR": {
+   "name": "Pluto TV Histoire",
+   "about": "Documentaries · Germany"
+  },
+  "PlutoTVInside.de@FR": {
+   "name": "Pluto TV Inside",
+   "about": "Entertainment · Germany"
+  },
+  "PlutoTVKidsClassics.de@FR": {
+   "name": "Pluto TV Kids Classics",
+   "about": "Kids · Germany"
+  },
+  "PlutoTVPolar.de@FR": {
+   "name": "Pluto TV Polar",
+   "about": "Series · Germany"
+  },
+  "PlutoTVRetroToons.de@FR": {
+   "name": "Pluto TV Retro Toons",
+   "about": "Kids · Germany"
+  },
+  "PlutoTVSeriesFantastiques.de@FR": {
+   "name": "Pluto TV Séries Fantastiques",
+   "about": "Series · Germany"
+  },
+  "PlutoTVSuperKids.de@FR": {
+   "name": "Pluto TV Super Kids",
+   "about": "Kids · Germany"
+  },
+  "PlutoTVTeen.de@FR": {
+   "name": "Pluto TV Teen",
+   "about": "Kids · Germany"
+  },
+  "PlutoTVTelerealiteFrance.de@FR": {
+   "name": "Pluto TV Téléréalité France",
+   "about": "Entertainment · Germany"
+  },
+  "PlutoTVToons.de@FR": {
+   "name": "Pluto TV Toons",
+   "about": "Kids · Germany"
+  },
+  "PressTVFrench.ir@SD": {
+   "name": "Press TV French",
+   "about": "News · Iran"
+  },
+  "Prime.sy@HD": {
+   "name": "Prime",
+   "about": "Sports · Syria"
+  },
+  "PuissanceTV.fr@SD": {
+   "name": "Puissance TV",
+   "about": "General TV · France"
+  },
+  "Pulse95Radio.ae@SD": {
+   "name": "Pulse95 Radio",
+   "about": "Radio · United Arab Emirates"
+  },
+  "QatarTVTheHolyQuran.qa@HD": {
+   "name": "Qatar TV The Holy Quran",
+   "about": "Islamic TV · Qatar"
+  },
+  "RASDTV.eh@SD": {
+   "name": "RASD TV",
+   "about": "General TV · Western Sahara"
+  },
+  "RHTGuadeloupe.gp@SD": {
+   "name": "RHT Guadeloupe",
+   "about": "Music · Guadeloupe"
+  },
+  "RLPROTV.cd@SD": {
+   "name": "RL PRO TV",
+   "about": "Documentaries · DR Congo"
+  },
+  "RMCDecouverte.fr@SD": {
+   "name": "RMC Decouverte",
+   "about": "General TV · France"
+  },
+  "RMCLife.fr@SD": {
+   "name": "RMC Life",
+   "about": "Entertainment · France"
+  },
+  "RMCStory.fr@SD": {
+   "name": "RMC Story",
+   "about": "General TV · France"
+  },
+  "RTB.bf@SD": {
+   "name": "RTB",
+   "about": "General TV · Burkina Faso"
+  },
+  "RTHTV2Gospel.us@SD": {
+   "name": "RTH-TV2 Gospel",
+   "about": "Christian TV · United States"
+  },
+  "RTJVA.tg@SD": {
+   "name": "RT JVA",
+   "about": "Christian TV · Togo"
+  },
+  "RTL9.lu@SD": {
+   "name": "RTL9",
+   "about": "Entertainment · Luxembourg"
+  },
+  "RTLZwee.lu@SD": {
+   "name": "RTL Zwee",
+   "about": "General TV · Luxembourg"
+  },
+  "RTNBDivertissement.bi@SD": {
+   "name": "RTNB Divertissement",
+   "about": "Entertainment · Burundi"
+  },
+  "RTS1.ch@SD": {
+   "name": "RTS 1",
+   "about": "General TV · Switzerland"
+  },
+  "RTVC.ci@SD": {
+   "name": "RTVC",
+   "about": "Christian TV · Côte d'Ivoire"
+  },
+  "RadioAlbaladTV.ps@SD": {
+   "name": "Radio Albalad TV",
+   "about": "General TV · Palestine"
+  },
+  "RadioFannJordanStudio.jo@SD": {
+   "name": "Radio Fann Jordan Studio",
+   "about": "Radio · Jordan"
+  },
+  "RadioTele4VEH.ht@SD": {
+   "name": "Radio Télé 4VEH",
+   "about": "Christian TV · Haiti"
+  },
+  "RadioTeleEvangileSansLimite.ca@SD": {
+   "name": "Radio Tele Evangile Sans Limite",
+   "about": "Christian TV · Canada"
+  },
+  "RadioTeleFullGospel.ht@SD": {
+   "name": "Radio Tele Full Gospel",
+   "about": "Christian TV · Haiti"
+  },
+  "RadioTeleGinen.ht@SD": {
+   "name": "Radio Tele Ginen",
+   "about": "General TV · Haiti"
+  },
+  "RadioTeleHit.ht@SD": {
+   "name": "Radio Télé Hit",
+   "about": "Music · Haiti"
+  },
+  "RadioTeleSentinel.us@SD": {
+   "name": "Radio Tele Sentinel",
+   "about": "Christian TV · United States"
+  },
+  "RadioYaqeenJordanCityView.jo@SD": {
+   "name": "Radio Yaqeen Jordan City View",
+   "about": "Radio · Jordan"
+  },
+  "RajeenTV.ps@SD": {
+   "name": "Rajeen TV",
+   "about": "General TV · Palestine"
+  },
+  "RedTVLebanon.lb@HD": {
+   "name": "Red TV Lebanon",
+   "about": "News · Lebanon"
+  },
+  "RojavaTV.sy@SD": {
+   "name": "Rojava TV",
+   "about": "General TV · Syria"
+  },
+  "RonahiTV.sy@SD": {
+   "name": "Ronahi TV",
+   "about": "General TV · Syria"
+  },
+  "RotanaCinemaKSA.sa@SD": {
+   "name": "Rotana Cinema KSA",
+   "about": "Movies · Saudi Arabia"
+  },
+  "RotanaClassic.sa@SD": {
+   "name": "Rotana Classic",
+   "about": "General TV · Saudi Arabia"
+  },
+  "RotanaClip.sa@SD": {
+   "name": "Rotana Clip",
+   "about": "Music · Saudi Arabia"
+  },
+  "RotanaMusic.sa@SD": {
+   "name": "Rotana Music",
+   "about": "Music · Saudi Arabia"
+  },
+  "RotanaRadioJordanStudio.jo@SD": {
+   "name": "Rotana Radio Jordan Studio",
+   "about": "Radio · Jordan"
+  },
+  "RotanaTarabJordanCityView.jo@SD": {
+   "name": "Rotana Tarab Jordan City View",
+   "about": "Music · Jordan"
+  },
+  "RwandaTV.rw@SD": {
+   "name": "RTV Rwanda",
+   "about": "General TV · Rwanda"
+  },
+  "SafeerTV.uk@SD": {
+   "name": "Safeer TV",
+   "about": "Islamic TV · United Kingdom"
+  },
+  "SamarraTV.iq@SD": {
+   "name": "Samarra TV",
+   "about": "General TV · Iraq"
+  },
+  "Sat7Arabic.cy@SD": {
+   "name": "Sat 7 Arabic",
+   "about": "Christian TV · Cyprus"
+  },
+  "Sat7Kids.cy@SD": {
+   "name": "Sat 7 Kids",
+   "about": "Kids · Cyprus"
+  },
+  "SaudiaRadio.sa@SD": {
+   "name": "Saudia Radio",
+   "about": "Radio · Saudi Arabia"
+  },
+  "Savoirmedia.ca@CFTUDT": {
+   "name": "Canal Savoir",
+   "about": "Education · Canada"
+  },
+  "SciFi.fr@HD": {
+   "name": "SciFi",
+   "about": "Entertainment · France"
+  },
+  "ScienceVieTV.fr@SD": {
+   "name": "Science & Vie TV",
+   "about": "Science · France"
+  },
+  "ScreamIN.fr@SD": {
+   "name": "Zylo ScreamIN",
+   "about": "Movies · France"
+  },
+  "SenJeunesTV.sn@SD": {
+   "name": "SenJeunes TV",
+   "about": "General TV · Senegal"
+  },
+  "SenewebTV.sn@SD": {
+   "name": "Seneweb TV",
+   "about": "General TV · Senegal"
+  },
+  "SensesTV.lb@SD": {
+   "name": "Senses TV",
+   "about": "General TV · Lebanon"
+  },
+  "SerajTV.ps@SD": {
+   "name": "Seraj TV",
+   "about": "News · Palestine"
+  },
+  "SerieClub.fr@SD": {
+   "name": "Serie Club",
+   "about": "General TV · France"
+  },
+  "SeriesbyPlutoTV.de@FR": {
+   "name": "Series by Pluto TV",
+   "about": "Series · Germany"
+  },
+  "ShababFM.ps@SD": {
+   "name": "Shabab FM",
+   "about": "Radio · Palestine"
+  },
+  "ShamsTV.iq@SD": {
+   "name": "Shams TV",
+   "about": "News · Iraq"
+  },
+  "Sharjah2.ae@SD": {
+   "name": "Sharjah 2",
+   "about": "General TV · United Arab Emirates"
+  },
+  "SharjahRadio.ae@SD": {
+   "name": "Sharjah Radio",
+   "about": "Radio · United Arab Emirates"
+  },
+  "SharjahRadioQuran.ae@SD": {
+   "name": "Sharjah Radio Quran",
+   "about": "Quran radio · United Arab Emirates"
+  },
+  "SharjahTV.ae@SD": {
+   "name": "Sharjah TV",
+   "about": "General TV · United Arab Emirates"
+  },
+  "SkyNewsArabia.ae@HD": {
+   "name": "Sky News Arabia",
+   "about": "News · United Arab Emirates"
+  },
+  "SkyNewsArabiaVertical.ae@HD": {
+   "name": "Sky News Arabia Vertical",
+   "about": "News · United Arab Emirates"
+  },
+  "SonyOneBlacklist.fr@HD": {
+   "name": "Sony One Blacklist",
+   "about": "Series · France"
+  },
+  "SonyOneFavoris.fr@HD": {
+   "name": "Sony One Favoris",
+   "about": "Movies · France"
+  },
+  "SonyOneHitsAction.fr@HD": {
+   "name": "Sony One Hits Action",
+   "about": "Movies · France"
+  },
+  "SonyOneHitsComedie.fr@HD": {
+   "name": "Sony One Hits Comedie",
+   "about": "Movies · France"
+  },
+  "SophiaTVFrancais.de@SD": {
+   "name": "Sophia TV Français",
+   "about": "Christian TV · Germany"
+  },
+  "SouthParkEnFrancais.us@CA": {
+   "name": "South Park En Français",
+   "about": "Animation · United States"
+  },
+  "SpacetoonArabic.ae@SD": {
+   "name": "Spacetoon Arabic",
+   "about": "Kids · United Arab Emirates"
+  },
+  "StingrayClassica.ca@SD": {
+   "name": "Stingray Classica",
+   "about": "Music · Canada"
+  },
+  "StoryChannelTV.ma@SD": {
+   "name": "StoryChannel TV",
+   "about": "Culture · Morocco"
+  },
+  "Sud1ere.fr@SD": {
+   "name": "Sud1ere",
+   "about": "General TV · France"
+  },
+  "SyriaTV.sy@SD": {
+   "name": "Syria TV",
+   "about": "News · Syria"
+  },
+  "T18.fr@HD": {
+   "name": "T18",
+   "about": "General TV · France"
+  },
+  "TF1.fr@SD": {
+   "name": "TF1",
+   "about": "Entertainment · France"
+  },
+  "TF1SeriesFilms.fr@SD": {
+   "name": "TF1 Series Films",
+   "about": "Movies · France"
+  },
+  "TFX.fr@SD": {
+   "name": "TFX",
+   "about": "General TV · France"
+  },
+  "TMA.gp@SD": {
+   "name": "TMA",
+   "about": "Music · Guadeloupe"
+  },
+  "TMC.fr@SD": {
+   "name": "TMC",
+   "about": "General TV · France"
+  },
+  "TRTArabi.tr@SD": {
+   "name": "TRT Arabi",
+   "about": "News · Turkiye"
+  },
+  "TV2.dz@SD": {
+   "name": "TV2 · Canal Algérie (EPTV)",
+   "about": "General TV · Algeria"
+  },
+  "TV3V.fr@SD": {
+   "name": "TV3V",
+   "about": "General TV · France"
+  },
+  "TV5MONDEChefs.fr@SD": {
+   "name": "TV5MONDE Chefs",
+   "about": "Lifestyle · France"
+  },
+  "TV5MondeAfrica.fr@SD": {
+   "name": "TV5Monde Africa",
+   "about": "General TV · France"
+  },
+  "TV5MondeEurope.fr@SD": {
+   "name": "TV5Monde Europe",
+   "about": "General TV · France"
+  },
+  "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": {
+   "name": "TV5Monde France Belgium Switzerland Monaco",
+   "about": "General TV · France"
+  },
+  "TV5MondeInfo.fr@SD": {
+   "name": "TV5Monde Info",
+   "about": "News · France"
+  },
+  "TV5MondeStyle.fr@SD": {
+   "name": "TV5Monde Style",
+   "about": "Lifestyle · France"
+  },
+  "TV5QuebecCanada.ca@SD": {
+   "name": "TV5 Quebec Canada",
+   "about": "Culture · Canada"
+  },
+  "TV7Colmar.fr@SD": {
+   "name": "TV7 Colmar",
+   "about": "General TV · France"
+  },
+  "TVAlBayane.ci@SD": {
+   "name": "TV Al Bayane",
+   "about": "Islamic TV · Côte d'Ivoire"
+  },
+  "TVAlsace.fr@HD": {
+   "name": "TV Alsace",
+   "about": "General TV · France"
+  },
+  "TVBreizh.fr@SD": {
+   "name": "TV Breizh",
+   "about": "General TV · France"
+  },
+  "TVCARiBGospel.sx@SD": {
+   "name": "TVCARiB Gospel",
+   "about": "Christian TV · Sint Maarten"
+  },
+  "TVFamille.mq@SD": {
+   "name": "TV Famille",
+   "about": "Christian TV · Martinique"
+  },
+  "TVLux.be@SD": {
+   "name": "TV Lux",
+   "about": "General TV · Belgium"
+  },
+  "TVM3.ch@SD": {
+   "name": "TVM 3",
+   "about": "Music · Switzerland"
+  },
+  "TVMonaco.mc@SD": {
+   "name": "TV Monaco",
+   "about": "General TV · Monaco"
+  },
+  "TVMulhouse.fr@HD": {
+   "name": "TV Mulhouse",
+   "about": "General TV · France"
+  },
+  "TahaTV.lb@SD": {
+   "name": "Taha TV",
+   "about": "Kids · Lebanon"
+  },
+  "TakbeerTV.uk@SD": {
+   "name": "Takbeer TV",
+   "about": "Islamic TV · United Kingdom"
+  },
+  "TanasuhTV.ly@HD": {
+   "name": "Tanasuh TV",
+   "about": "General TV · Libya"
+  },
+  "TebeoTV.fr@SD": {
+   "name": "Tebeo TV",
+   "about": "General TV · France"
+  },
+  "TeleBoston.us@SD": {
+   "name": "Tele Boston",
+   "about": "Entertainment · United States"
+  },
+  "TeleLouange.ht@SD": {
+   "name": "Tele Louange",
+   "about": "Christian TV · Haiti"
+  },
+  "TeleMB.be@SD": {
+   "name": "TeleMB",
+   "about": "General TV · Belgium"
+  },
+  "TelePeyi.gf@SD": {
+   "name": "Télé Péyi",
+   "about": "General TV · French Guiana"
+  },
+  "TeleTchad.td@SD": {
+   "name": "Tele Tchad",
+   "about": "General TV · Chad"
+  },
+  "TeleZoukla.mq@SD": {
+   "name": "Tele Zoukla",
+   "about": "Music · Martinique"
+  },
+  "Telepace2.it@SD": {
+   "name": "Telepace 2",
+   "about": "Christian TV · Italy"
+  },
+  "Telepace4.it@SD": {
+   "name": "Telepace 4",
+   "about": "Christian TV · Italy"
+  },
+  "Telesambre.be@SD": {
+   "name": "Telesambre",
+   "about": "General TV · Belgium"
+  },
+  "TelevisionEspoir47.tg@SD": {
+   "name": "Television Espoir 47",
+   "about": "General TV · Togo"
+  },
+  "Teva.fr@SD": {
+   "name": "Teva",
+   "about": "General TV · France"
+  },
+  "ThaqalaynTV.tr@SD": {
+   "name": "Althaqalayn TV",
+   "about": "Islamic TV · Turkiye"
+  },
+  "Tipik.be@SD": {
+   "name": "Tipik",
+   "about": "General TV · Belgium"
+  },
+  "ToutelHistoire.fr@SD": {
+   "name": "Toute l'Histoire",
+   "about": "General TV · France"
+  },
+  "ToutlemondedetesteChris.de@FR": {
+   "name": "Tout le monde déteste Chris",
+   "about": "Series · Germany"
+  },
+  "TraceAfrica.fr@SD": {
+   "name": "Trace Africa",
+   "about": "Music · France"
+  },
+  "TraceAfrikora.fr@SD": {
+   "name": "Trace Afrikora",
+   "about": "Music · France"
+  },
+  "TraceAyiti.fr@SD": {
+   "name": "Trace Ayiti",
+   "about": "Music · France"
+  },
+  "TraceCaribbean.fr@SD": {
+   "name": "Trace Caribbean",
+   "about": "Music · France"
+  },
+  "TraceGospel.fr@SD": {
+   "name": "Trace Gospel",
+   "about": "Christian TV · France"
+  },
+  "TraceIvoire.fr@SD": {
+   "name": "Trace Ivoire",
+   "about": "Music · France"
+  },
+  "TraceKitoko.fr@SD": {
+   "name": "Trace Kitoko",
+   "about": "Music · France"
+  },
+  "TraceLatina.fr@SD": {
+   "name": "Trace Latina",
+   "about": "Music · France"
+  },
+  "TraceMboa.fr@SD": {
+   "name": "Trace Mboa",
+   "about": "Music · France"
+  },
+  "TraceMuzika.fr@SD": {
+   "name": "Trace Muzika",
+   "about": "Music · France"
+  },
+  "TraceSportStars.fr@HD": {
+   "name": "Trace Sport Stars (Australia)",
+   "about": "Sports · France"
+  },
+  "TraceUrban.fr@AfricaFranco": {
+   "name": "Trace Urban Africa Franco",
+   "about": "Music · France"
+  },
+  "TraceUrban.fr@SD": {
+   "name": "Trace Urban (Australia)",
+   "about": "Music · France"
+  },
+  "TraceVanillaIslands.fr@SD": {
+   "name": "Trace Vanilla Islands",
+   "about": "Music · France"
+  },
+  "TrueCrimebyPlutoTV.de@FR": {
+   "name": "True Crime by Pluto TV",
+   "about": "Series · Germany"
+  },
+  "Turkmenistan.tm@SD": {
+   "name": "Türkmenistan",
+   "about": "General TV · Turkmenistan"
+  },
+  "UNews.lb@SD": {
+   "name": "UNews",
+   "about": "News · Lebanon"
+  },
+  "UTV.iq@SD": {
+   "name": "UTV",
+   "about": "General TV · Iraq"
+  },
+  "UshuaiaTV.fr@SD": {
+   "name": "Ushuaia TV",
+   "about": "General TV · France"
+  },
+  "VaticanMedia.va@SD": {
+   "name": "Vatican Media",
+   "about": "Christian TV · Vatican"
+  },
+  "VilayetTV.az@SD": {
+   "name": "Vilayet TV",
+   "about": "Islamic TV · Azerbaijan"
+  },
+  "VoiceofLebanon.lb@SD": {
+   "name": "Voice of Lebanon",
+   "about": "News · Lebanon"
+  },
+  "VosgesTV.fr@SD": {
+   "name": "Vosges Télévision",
+   "about": "General TV · France"
+  },
+  "VoyagesSaveurs.es@FR": {
+   "name": "Voyages & Saveurs",
+   "about": "Travel · Spain"
+  },
+  "W9.fr@SD": {
+   "name": "W9",
+   "about": "Entertainment · France"
+  },
+  "WalkerTexasRanger.us@France": {
+   "name": "Walker Texas Ranger",
+   "about": "Series · United States"
+  },
+  "WasatTV.ly@SD": {
+   "name": "Wasat TV",
+   "about": "General TV · Libya"
+  },
+  "WatanTV.eg@SD": {
+   "name": "Watan TV",
+   "about": "General TV · Egypt"
+  },
+  "WatarRadio.ae@SD": {
+   "name": "Watar Radio",
+   "about": "Radio · United Arab Emirates"
+  },
+  "WatarTV.ps@SD": {
+   "name": "Watar TV",
+   "about": "General TV · Palestine"
+  },
+  "WattanTV.ps@SD": {
+   "name": "Wattan TV",
+   "about": "General TV · Palestine"
+  },
+  "WelatTV.sy@HD": {
+   "name": "Welat TV",
+   "about": "News · Syria"
+  },
+  "Yaquelaveritequicompte.us@France": {
+   "name": "Y'a que la vérité qui compte",
+   "about": "Entertainment · United States"
+  },
+  "YemenTodayTV.ye@SD": {
+   "name": "Yemen Today TV",
+   "about": "General TV · Yemen"
+  },
+  "ZagrosTV.iq@SD": {
+   "name": "Zagros TV",
+   "about": "General TV · Iraq"
+  },
+  "ZeeOne.uk@French": {
+   "name": "Zee One",
+   "about": "Entertainment · United Kingdom"
+  },
+  "ZitataTV.mq@SD": {
+   "name": "Zitata TV",
+   "about": "General TV · Martinique"
+  },
+  "arte.fr@SD": {
+   "name": "arte",
+   "about": "Entertainment · France"
+  },
+  "i24NEWSArabic.il@SD": {
+   "name": "i24NEWS Arabic",
+   "about": "News · Israel"
+  },
+  "i24NEWSFrench.il@SD": {
+   "name": "i24NEWS French",
+   "about": "News · Israel"
+  },
+  "mfm.lb@HD": {
+   "name": "mfm",
+   "about": "Music · Lebanon"
+  },
+  "viaTelePaese.fr@SD": {
+   "name": "viàTéléPaese",
+   "about": "General TV · France"
+  },
+  "zenith.fr@HD": {
+   "name": "zenith",
+   "about": "Culture · France"
   }
  }
 }
