@@ -198,6 +198,10 @@
    "about": "News · Kuwait",
    "name": "KTV News"
   },
+  "LollywoodHDTV.cd@SD": {
+   "about": "Movies · DR Congo",
+   "name": "Lollywood HD TV"
+  },
   "MBC1.ae@SD": {
    "about": "General TV · United Arab Emirates",
    "name": "MBC 1"
@@ -334,6 +338,7 @@
   "JordanSport.jo@SD": "2026-12-28",
   "KTV1.kw@SD": "2026-12-28",
   "KTVNews.kw@SD": "2026-12-28",
+  "LollywoodHDTV.cd@SD": "2026-12-28",
   "MBC1.ae@SD": "2026-12-28",
   "MBC1Egypt.eg@HD": "2026-12-28",
   "MBC4.ae@SD": "2026-12-28",
