@@ -1,0 +1,934 @@
+{
+ "sources": {
+  "es_AE1": "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz",
+  "es_BE2": "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz",
+  "es_CA2": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+  "es_IL1": "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
+  "es_RAKUTEN1": "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz",
+  "es_TR3": "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
+  "mjh_Plex_all": "https://i.mjh.nz/Plex/all.xml.gz",
+  "mjh_PlutoTV_all": "https://i.mjh.nz/PlutoTV/all.xml.gz",
+  "mjh_PlutoTV_fr": "https://i.mjh.nz/PlutoTV/fr.xml.gz",
+  "mjh_SamsungTVPlus_all": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
+  "mjh_SamsungTVPlus_fr": "https://i.mjh.nz/SamsungTVPlus/fr.xml.gz",
+  "oe_belgium": "https://www.open-epg.com/files/belgium.xml.gz",
+  "oe_canada": "https://www.open-epg.com/files/canada.xml.gz",
+  "oe_egypt": "https://www.open-epg.com/files/egypt.xml.gz",
+  "oe_france": "https://www.open-epg.com/files/france.xml.gz",
+  "oe_luxembourg": "https://www.open-epg.com/files/luxembourg.xml.gz",
+  "oe_saudiarabia": "https://www.open-epg.com/files/saudiarabia.xml.gz",
+  "oe_senegal": "https://www.open-epg.com/files/senegal.xml.gz",
+  "oe_switzerland": "https://www.open-epg.com/files/switzerland.xml.gz",
+  "oe_uae": "https://www.open-epg.com/files/uae.xml.gz",
+  "xmltvfr_all": "https://xmltvfr.fr/xmltv/xmltv.xml.gz"
+ },
+ "clock_checks": {
+  "oe_egypt": {
+   "channel": "MBC4.eg",
+   "against": [
+    "oe_saudiarabia",
+    "MBC4En.sa"
+   ],
+   "default_hours": 2
+  },
+  "es_RAKUTEN1": {
+   "channel": "FR:.Ciné.Nanar.be",
+   "against": [
+    "mjh_Plex_all",
+    "6430aa45fc3be5947780904e-6490e44818a55242eea95993"
+   ],
+   "default_hours": 2
+  }
+ },
+ "channels": {
+  "2M.ma@SD": {
+   "source": "oe_senegal",
+   "channel": "2M.sn"
+  },
+  "2MMonde.ma@HD": {
+   "source": "xmltvfr_all",
+   "channel": "2MMonde.fr"
+  },
+  "2MMonde.ma@Plus1": {
+   "source": "xmltvfr_all",
+   "channel": "2MMonde.fr",
+   "shift_hours": 1
+  },
+  "2MMonde.ma@SD": {
+   "source": "xmltvfr_all",
+   "channel": "2MMonde.fr"
+  },
+  "6ter.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "6ter.fr"
+  },
+  "AB1.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "AB1.fr"
+  },
+  "ACTV.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ACTV.be"
+  },
+  "ADNTVPlus.fr@SD": {
+   "source": "mjh_SamsungTVPlus_all",
+   "channel": "FRBD5100001ZA"
+  },
+  "Action.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Action.fr"
+  },
+  "Africa24Sport.fr@SD": {
+   "source": "oe_senegal",
+   "channel": "AFRICA24SPORT.sn"
+  },
+  "AlArabyTV.qa@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "AlArabyTVEn.sa"
+  },
+  "AlArabyTV2.qa@SD": {
+   "source": "oe_france",
+   "channel": "Alaraby2.fr"
+  },
+  "AlEkhbariya.sa@SD": {
+   "source": "oe_uae",
+   "channel": "SaudiAlEkhbariya.ae"
+  },
+  "AlHadath.sa@SD": {
+   "source": "es_AE1",
+   "channel": "Al.Hadath.ae"
+  },
+  "AlIraqia.iq@SD": {
+   "source": "oe_egypt",
+   "channel": "IraqiaTV.eg"
+  },
+  "AlJadeed.lb@SD": {
+   "source": "oe_uae",
+   "channel": "AlJadeed.ae"
+  },
+  "AlJazeera.qa@Arabic": {
+   "source": "oe_france",
+   "channel": "AlJazeera.fr"
+  },
+  "AlRasheedTV.iq@SD": {
+   "source": "oe_egypt",
+   "channel": "Alrasheed.eg"
+  },
+  "AlRayyanOldTV.qa@SD": {
+   "source": "oe_uae",
+   "channel": "AlRayyanAlQadeem.ae"
+  },
+  "AlSaudiya.sa@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "Saudi1En.sa"
+  },
+  "AlSharqiya.iq@SD": {
+   "source": "oe_egypt",
+   "channel": "AlSharqiya.eg"
+  },
+  "Alarabiya.ae@SD": {
+   "source": "oe_switzerland",
+   "channel": "AlArabiya.ch"
+  },
+  "AlerteaMalibu.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60afaa535580be0007ac9ee4"
+  },
+  "Animaux.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Animaux.fr"
+  },
+  "AntenneReunion.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "AntenneReunion.fr"
+  },
+  "ArirangTV.kr@World": {
+   "source": "oe_switzerland",
+   "channel": "ArirangTV.ch"
+  },
+  "AsharqNews.sa@SD": {
+   "source": "oe_france",
+   "channel": "AsharqNews.fr"
+  },
+  "Automotolachaine.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ABMoteurs.fr"
+  },
+  "BBCArabic.uk@SD": {
+   "source": "oe_switzerland",
+   "channel": "BBCArabic.ch"
+  },
+  "BFM2.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "BFM2.fr"
+  },
+  "BFMAlsace.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Alsace20.fr"
+  },
+  "BFMBusiness.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BFMBusiness.fr"
+  },
+  "BFMCotedAzur.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "AzurTV.fr"
+  },
+  "BFMDICIAlpesduSud.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "DiciTvAlpes.fr"
+  },
+  "BFMDICIHauteProvence.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "DiciTvProvence.fr"
+  },
+  "BFMGrandLille.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BFMGrandLille.fr"
+  },
+  "BFMGrandLittoral.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BFMGrandLittoral.fr"
+  },
+  "BFMLyon.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TeleLyonMetropole.fr"
+  },
+  "BFMMarseille.fr@SD": {
+   "source": "oe_france",
+   "channel": "BFMMARSEILLEPROVENCE.fr"
+  },
+  "BFMNormandie.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LaChaineNormande.fr"
+  },
+  "BFMTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BFMTV.fr"
+  },
+  "BFMTechCo.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "01TV.fr"
+  },
+  "BFMVar.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "VarAzur.fr"
+  },
+  "BIPTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BipTV.fr"
+  },
+  "BX1.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "BX1.be"
+  },
+  "Bobleponge.us@CA": {
+   "source": "mjh_PlutoTV_all",
+   "channel": "66588931a3865300085ca800"
+  },
+  "Boomerang.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "Boomerang.fr"
+  },
+  "Bouke.be@SD": {
+   "source": "oe_belgium",
+   "channel": "Bouke.be"
+  },
+  "CGTNArabic.cn@SD": {
+   "source": "oe_uae",
+   "channel": "CGTNArabic.ae"
+  },
+  "CGTNFrench.cn@SD": {
+   "source": "oe_canada",
+   "channel": "CGTNFRENCH.ca"
+  },
+  "CNBCArabiya.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "CNBCArabiaEn.sa"
+  },
+  "CNews.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CNews.fr"
+  },
+  "Caillou.fr@SD": {
+   "source": "mjh_SamsungTVPlus_fr",
+   "channel": "FR4800002NE"
+  },
+  "Canal32.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Canal32.fr"
+  },
+  "CanalJ.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CanalJ.fr"
+  },
+  "CannesLerinsTV.fr@SD": {
+   "source": "oe_france",
+   "channel": "CannesLerinsTV.fr"
+  },
+  "Carac1.ch@SD": {
+   "source": "xmltvfr_all",
+   "channel": "RougeTV.ch"
+  },
+  "Carac2.ch@SD": {
+   "source": "oe_switzerland",
+   "channel": "CARAC2.ch"
+  },
+  "Carac3.ch@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LFMTV.ch"
+  },
+  "Carac4.ch@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CARAC4.ch"
+  },
+  "Carac5.ch@SD": {
+   "source": "oe_switzerland",
+   "channel": "CARAC5.ch"
+  },
+  "ChadaTV.ma@SD": {
+   "source": "oe_france",
+   "channel": "ChadaTV.fr"
+  },
+  "ChassePeche.fr@SD": {
+   "source": "es_BE2",
+   "channel": "CHASSE.&.PECHE.be"
+  },
+  "Cine666byPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "6823648580b2665220d9e69a"
+  },
+  "CineActionbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed1ff5c39700007e2204a"
+  },
+  "CineCatastrophebyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "65a69ef53af63d000825e0ee"
+  },
+  "CineHorreurbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "66e1978babec540008ce41ac"
+  },
+  "CineNanar.fr@SD": {
+   "source": "es_RAKUTEN1",
+   "channel": "FR:.Ciné.Nanar.be"
+  },
+  "CineRetrobyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed168f72fcd0007e56269"
+  },
+  "CineRomancebyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60812fc8539963000707d1e1"
+  },
+  "CineSciFibyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60c34592c911890007f29a73"
+  },
+  "CineThrillersbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60c3472a51a2050008dad272"
+  },
+  "CineWestern.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CineWestern.fr"
+  },
+  "CineWesternbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "65cca3e2ec452d0008af3a65"
+  },
+  "CinebyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed0f17564a300082b676a"
+  },
+  "CinedAsiebyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "62f3e2d000418d00070f7dbc"
+  },
+  "ComedyCentral.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "ComedyCentral.fr"
+  },
+  "ComedyCentral.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ComedyCentral.fr"
+  },
+  "CrimeDistrict.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CrimeDistrict.fr"
+  },
+  "DetectiveConan.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "62f3e8ad2a8e8000077b013d"
+  },
+  "DossiersFBI.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8edad922b10b000753bc37"
+  },
+  "EWTN.us@Canada": {
+   "source": "oe_canada",
+   "channel": "EWTNC.ca"
+  },
+  "EmotionL.fr@SD": {
+   "source": "es_RAKUTEN1",
+   "channel": "FR:.Emotion`L.be"
+  },
+  "EuronewsFrench.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Euronews.fr"
+  },
+  "FIFAPlus.uk@French": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "660c2a2d2433010008df7e92"
+  },
+  "FashionTV.ru@SD": {
+   "source": "xmltvfr_all",
+   "channel": "FashionTV.fr"
+  },
+  "France2.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "France2.fr"
+  },
+  "France24.fr@Arabic": {
+   "source": "oe_uae",
+   "channel": "France24Arabic.ae"
+  },
+  "France3.fr@CotedAzur": {
+   "source": "xmltvfr_all",
+   "channel": "France3CotedAzur.fr"
+  },
+  "France3.fr@National": {
+   "source": "xmltvfr_all",
+   "channel": "France3.fr"
+  },
+  "France4.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "France4.fr"
+  },
+  "France5.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "France5.fr"
+  },
+  "Franceinfo.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "FranceInfo.fr"
+  },
+  "FrequenceNovelas.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "FrequenceNovelas.fr"
+  },
+  "Gulli.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Gulli.fr"
+  },
+  "Heleneetlesgarcons.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "604f8de01b479400078fb1e7"
+  },
+  "HistoireTV.fr@SD": {
+   "source": "oe_belgium",
+   "channel": "HistoireTV.be"
+  },
+  "IciRadioCanadaTele.ca@CFHDDT": {
+   "source": "es_CA2",
+   "channel": "ICI.Tele.HD.ca2"
+  },
+  "InazumaEleven.us@France": {
+   "source": "mjh_PlutoTV_all",
+   "channel": "632c6df43d2bc5000751f621"
+  },
+  "InstantSaga.us@US": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60549e98061b5f000776866a"
+  },
+  "IntoCrime.fr@SD": {
+   "source": "es_RAKUTEN1",
+   "channel": "FR:.Into.Crime.be"
+  },
+  "InvestigationbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "6683cd2fca74680008772545"
+  },
+  "JordanTV.jo@SD": {
+   "source": "oe_uae",
+   "channel": "JordanTV.ae"
+  },
+  "LBC.sa@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "LBCEn.sa"
+  },
+  "LBCInternational.lb@SD": {
+   "source": "oe_egypt",
+   "channel": "LBCIEn.eg"
+  },
+  "LCI.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LCI.fr"
+  },
+  "LCP.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LaChaineParlementaire.fr"
+  },
+  "LEquipe.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LEquipe21.fr"
+  },
+  "LaUne.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LaUne.be"
+  },
+  "LeFigaroTVIledeFrance.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ViaGrandParis.fr"
+  },
+  "Lemiracledelamour.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60549c238c3f21000753d3e0"
+  },
+  "LesAnneesfac.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60afae68a7fc50000737186d"
+  },
+  "LesNouveauxDetectives.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8edb6df1ebb800072edf10"
+  },
+  "Lesfillesdacote.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60549d97cd7b090007c73314"
+  },
+  "LouisLaBrocante.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed6d569d2d4000864a976"
+  },
+  "M6.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "M6.fr"
+  },
+  "M6International.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "M6International.fr"
+  },
+  "MBC2.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "MBC2En.sa"
+  },
+  "MBC3.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "MBC3En.sa"
+  },
+  "MBCAction.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "MBCActionEn.sa"
+  },
+  "MBCMasr.eg@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "MBCMASREn.sa"
+  },
+  "MGGTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ES1.fr"
+  },
+  "MTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "MTV.fr"
+  },
+  "MTVCLASSICS.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f92b56a367e170007cd43f4"
+  },
+  "MTVLebanon.lb@SD": {
+   "source": "oe_senegal",
+   "channel": "MTVLEBANON.sn"
+  },
+  "Mangas.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Mangas.fr"
+  },
+  "Matele.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "MaTele.be"
+  },
+  "MaxTV.ch@SD": {
+   "source": "oe_switzerland",
+   "channel": "MaxTV.ch"
+  },
+  "Melody.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Melody.fr"
+  },
+  "MrBeanAnimated.uk@FR": {
+   "source": "mjh_SamsungTVPlus_fr",
+   "channel": "FR90000160"
+  },
+  "MyZenTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "MyZenTV.fr"
+  },
+  "NOVO19.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "NOVO19.fr"
+  },
+  "NatureTime.ca@France": {
+   "source": "es_RAKUTEN1",
+   "channel": "FR:.Nature.Time.be"
+  },
+  "NauticalChannel.it@SD": {
+   "source": "xmltvfr_all",
+   "channel": "NauticalChannel.fr"
+  },
+  "NickJrArabia.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "NickJrEn.sa"
+  },
+  "Nickelodeon.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Nickelodeon.fr"
+  },
+  "NickelodeonArabia.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "NickelodeonEn.sa"
+  },
+  "NickelodeonJunior.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "NickelodeonJunior.fr"
+  },
+  "Nicktoons.fr@SD": {
+   "source": "oe_switzerland",
+   "channel": "NicktoonsF.ch"
+  },
+  "NicktoonsArabia.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "NickToonsEn.sa"
+  },
+  "OmanSportsTV.om@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "OmanTVSportEn.sa"
+  },
+  "OmanTV.om@SD": {
+   "source": "oe_egypt",
+   "channel": "Oman.eg"
+  },
+  "OnePiece.us@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "6380c94947c72b0007ee9a13"
+  },
+  "ParisPremiere.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "ParisPremiere.fr"
+  },
+  "PlutoTV90sClassics.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "66b4990746762a00084c2f78"
+  },
+  "PlutoTVANIMEGO.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "691b3669c48674840c3b832a"
+  },
+  "PlutoTVAnimaux.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "60925a44f0350600075a1fdc"
+  },
+  "PlutoTVAventure.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "611e7811eb9daf000764cbfd"
+  },
+  "PlutoTVBrigadeCriminelle.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "684bf01df7d8b74b625b7dd1"
+  },
+  "PlutoTVComedie.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8eb91bb9b9e7000817e67f"
+  },
+  "PlutoTVComediesCultes.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "67b4b2d976a934282e92d71c"
+  },
+  "PlutoTVCuisine.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed48146ba9e00078424b6"
+  },
+  "PlutoTVDating.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "682318568e6c0f2f6c6e0038"
+  },
+  "PlutoTVFrenchCollection.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "62f3e0522443200008c567d7"
+  },
+  "PlutoTVHistoire.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "611e771e2f5f180007002224"
+  },
+  "PlutoTVInside.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed3892ed7bb000741a1d2"
+  },
+  "PlutoTVKidsClassics.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "654a58dbf9cc82000868f0fb"
+  },
+  "PlutoTVPolar.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed4dbf6bb0800071ffbcb"
+  },
+  "PlutoTVRetroToons.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "611e6a9b4bb5790007a6f0f8"
+  },
+  "PlutoTVSeriesFantastiques.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "625ec7a1c853fd00073b38fd"
+  },
+  "PlutoTVSuperKids.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "652557d93fd33c000802f995"
+  },
+  "PlutoTVTeen.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8eb99ff17815000784a3b0"
+  },
+  "PlutoTVTelerealiteFrance.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "699865ccac36b147e74619fe"
+  },
+  "PlutoTVToons.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8eba14a4ffb8000764e950"
+  },
+  "PuissanceTV.fr@SD": {
+   "source": "oe_france",
+   "channel": "PuissanceTV.fr"
+  },
+  "RMCDecouverte.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "RMCDecouverte.fr"
+  },
+  "RMCStory.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Numero23.fr"
+  },
+  "RTL9.lu@SD": {
+   "source": "xmltvfr_all",
+   "channel": "RTL9.fr"
+  },
+  "RTLZwee.lu@SD": {
+   "source": "oe_luxembourg",
+   "channel": "RTLZwee.lu"
+  },
+  "RTS1.ch@SD": {
+   "source": "xmltvfr_all",
+   "channel": "RTSUn.ch"
+  },
+  "RotanaCinemaKSA.sa@SD": {
+   "source": "oe_uae",
+   "channel": "RotanaCinemaKSA.ae"
+  },
+  "RotanaClassic.sa@SD": {
+   "source": "oe_egypt",
+   "channel": "RotanaClassic.eg"
+  },
+  "Savoirmedia.ca@CFTUDT": {
+   "source": "xmltvfr_all",
+   "channel": "CanalSavoir.ca"
+  },
+  "SciFi.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "Syfy.fr"
+  },
+  "ScienceVieTV.fr@SD": {
+   "source": "es_BE2",
+   "channel": "SCIENCE.&.VIE.TV.be"
+  },
+  "ScreamIN.fr@SD": {
+   "source": "es_RAKUTEN1",
+   "channel": "FR:.ScreamIN.be"
+  },
+  "SerieClub.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "serieclub.fr"
+  },
+  "SeriesbyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f8ed2d1c34c2300073bf02c"
+  },
+  "SharjahTV.ae@SD": {
+   "source": "oe_egypt",
+   "channel": "SharjahTV.eg"
+  },
+  "SkyNewsArabia.ae@HD": {
+   "source": "es_BE2",
+   "channel": "Sky.News.Arabia.be"
+  },
+  "SkyNewsArabia.ae@SD": {
+   "source": "es_BE2",
+   "channel": "Sky.News.Arabia.be"
+  },
+  "SonyOneBlacklist.fr@HD": {
+   "source": "mjh_SamsungTVPlus_fr",
+   "channel": "FR300010HD"
+  },
+  "SonyOneFavoris.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "SonyOneFavoris.fr"
+  },
+  "SonyOneHitsAction.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "SonyOneHitsAction.fr"
+  },
+  "SonyOneHitsComedie.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "SonyOneHitsComedy.fr"
+  },
+  "SouthParkEnFrancais.us@CA": {
+   "source": "mjh_PlutoTV_all",
+   "channel": "62bdb919d36cbd0007e6ab8a"
+  },
+  "SpacetoonArabic.ae@SD": {
+   "source": "oe_saudiarabia",
+   "channel": "SpaceToonEn.sa"
+  },
+  "StingrayClassica.ca@SD": {
+   "source": "xmltvfr_all",
+   "channel": "StingrayClassica.fr"
+  },
+  "T18.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "T18.fr"
+  },
+  "TF1.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TF1.fr"
+  },
+  "TF1SeriesFilms.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TF1SeriesFilms.fr"
+  },
+  "TFX.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "NT1.fr"
+  },
+  "TRTArabi.tr@SD": {
+   "source": "es_TR3",
+   "channel": "TRT.ARABI.tr"
+  },
+  "TV5MONDEChefs.fr@SD": {
+   "source": "mjh_Plex_all",
+   "channel": "697140a85d851f5e69414688-68b74890b5b437bf872b6b72"
+  },
+  "TV5MondeAfrica.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TV5MondeAfrique.fr"
+  },
+  "TV5MondeEurope.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TV5MondeEurope.fr"
+  },
+  "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TV5Monde.fr"
+  },
+  "TV5QuebecCanada.ca@SD": {
+   "source": "es_CA2",
+   "channel": "TV.5.Québec.Canada.HD.ca2"
+  },
+  "TVBreizh.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TvBreizh.fr"
+  },
+  "TVLux.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TVLux.be"
+  },
+  "TVM3.ch@SD": {
+   "source": "oe_switzerland",
+   "channel": "TVM3.ch"
+  },
+  "TVMonaco.mc@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TVMonaco.fr"
+  },
+  "TebeoTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Tebeo.fr"
+  },
+  "TeleMB.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TeleMB.be"
+  },
+  "Telesambre.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TeleSambre.be"
+  },
+  "Teva.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Teva.fr"
+  },
+  "Tipik.be@SD": {
+   "source": "xmltvfr_all",
+   "channel": "LaDeux.be"
+  },
+  "ToutelHistoire.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TouteHistoire.fr"
+  },
+  "ToutlemondedetesteChris.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "67b4b4a21a5ca760802d25fd"
+  },
+  "TraceLatina.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceLatina.fr"
+  },
+  "TraceSportStars.fr@HD": {
+   "source": "xmltvfr_all",
+   "channel": "TRACESportStars.fr"
+  },
+  "TraceUrban.fr@AfricaFranco": {
+   "source": "xmltvfr_all",
+   "channel": "TraceUrban.fr"
+  },
+  "TraceUrban.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceUrban.fr"
+  },
+  "TrueCrimebyPlutoTV.de@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "5f914f4b36d67d0007a91a04"
+  },
+  "UTV.iq@SD": {
+   "source": "oe_egypt",
+   "channel": "Utv.eg"
+  },
+  "VosgesTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "VosgesTV.fr"
+  },
+  "VoyagesSaveurs.es@FR": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "680291e38e1ff89c2427aefd"
+  },
+  "WalkerTexasRanger.us@France": {
+   "source": "mjh_PlutoTV_all",
+   "channel": "635659445b4c4700076d2ad1"
+  },
+  "Yaquelaveritequicompte.us@France": {
+   "source": "mjh_PlutoTV_fr",
+   "channel": "612e044c970e6f00083bcf3b"
+  },
+  "arte.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Arte.fr"
+  },
+  "i24NEWSArabic.il@SD": {
+   "source": "es_IL1",
+   "channel": "i24NEWS.ARABIC.il"
+  },
+  "i24NEWSFrench.il@SD": {
+   "source": "es_IL1",
+   "channel": "i24NEWS.FRENCH.il"
+  }
+ }
+}
