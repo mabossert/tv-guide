@@ -1,0 +1,366 @@
+{
+ "channels": {
+  "Aflam.sa@SD": {
+   "channel": "989622",
+   "source": "shahid"
+  },
+  "AjmanTV.ae@SD": {
+   "channel": "Ajman.TV.HD.ae",
+   "source": "es_AE1"
+  },
+  "AmmanTV.jo@SD": {
+   "channel": "Amman.TV.HD.ae",
+   "source": "es_AE1"
+  },
+  "AsharqDiscovery.sa@SD": {
+   "channel": "1001845",
+   "source": "shahid"
+  },
+  "BabAlHara.sa@SD": {
+   "channel": "975435",
+   "source": "shahid"
+  },
+  "BahrainInternational.bh@SD": {
+   "channel": "Bahrain.International.ae",
+   "source": "es_AE1"
+  },
+  "BahrainTV.bh@SD": {
+   "channel": "Bahrain.TV.HD.ae",
+   "source": "es_AE1"
+  },
+  "Fairuz.sa@HD": {
+   "channel": "49923172215352",
+   "source": "shahid"
+  },
+  "JordanSport.jo@SD": {
+   "channel": "Jordan.Sport.HD.ae",
+   "source": "es_AE1"
+  },
+  "MBC1.ae@SD": {
+   "channel": "387238",
+   "source": "shahid"
+  },
+  "MBC4.ae@SD": {
+   "channel": "400919",
+   "source": "shahid"
+  },
+  "MBC5.ae@SD": {
+   "channel": "387937",
+   "source": "shahid"
+  },
+  "MBCBollywood.ae@SD": {
+   "channel": "409387",
+   "source": "shahid"
+  },
+  "MBCDrama.ae@SD": {
+   "channel": "387251",
+   "source": "shahid"
+  },
+  "MBCIraq.iq@SD": {
+   "channel": "387294",
+   "source": "shahid"
+  },
+  "MBCMasr2.eg@SD": {
+   "channel": "387293",
+   "source": "shahid"
+  },
+  "MBCMasrDrama.sa@SD": {
+   "channel": "49923122575716",
+   "source": "shahid"
+  },
+  "MBCPlusDrama.sa@SD": {
+   "channel": "387296",
+   "source": "shahid"
+  },
+  "Maraya.sa@HD": {
+   "channel": "988045",
+   "source": "shahid"
+  },
+  "MoviesAction.sa@SD": {
+   "channel": "986064",
+   "source": "shahid"
+  },
+  "MoviesThriller.sa@SD": {
+   "channel": "986069",
+   "source": "shahid"
+  },
+  "PalestineToday.ps@SD": {
+   "channel": "Palestine.Today.ae",
+   "source": "es_AE1"
+  },
+  "RabehSaqer.sa@HD": {
+   "channel": "49923172117967",
+   "source": "shahid"
+  },
+  "SBC.sa@SD": {
+   "channel": "SBC.HD.ae",
+   "source": "es_AE1"
+  },
+  "SudanTV.sd@SD": {
+   "channel": "Sudan.TV.ae",
+   "source": "es_AE1"
+  },
+  "ZeeAflam.ae@SD": {
+   "channel": "Zee.Aflam.ae",
+   "source": "es_AE1"
+  },
+  "ZeeAlwan.ae@SD": {
+   "channel": "Zee.Alwan.ae",
+   "source": "es_AE1"
+  }
+ },
+ "placeholders": {
+  "Aflam.sa@SD": {
+   "about": "Movies · Saudi Arabia",
+   "name": "Aflam"
+  },
+  "AjmanTV.ae@SD": {
+   "about": "General TV · United Arab Emirates",
+   "name": "Ajman TV"
+  },
+  "AlMasirahMubacher.ye@SD": {
+   "about": "News · Yemen",
+   "name": "Al Masirah Mubacher"
+  },
+  "AlSaudiyaAlaan.sa@SD": {
+   "about": "General TV · Saudi Arabia",
+   "name": "Al Saudiya Alaan"
+  },
+  "AlSouriyaTV.sy@HD": {
+   "about": "General TV · Syria",
+   "name": "Al-Souriya TV"
+  },
+  "Althania.sy@SD": {
+   "about": "General TV · Syria",
+   "name": "Althania"
+  },
+  "AmmanTV.jo@SD": {
+   "about": "General TV · Jordan",
+   "name": "Amman TV"
+  },
+  "AnwarTV2.iq@SD": {
+   "about": "News · Iraq",
+   "name": "Anwar TV2"
+  },
+  "AsharqDiscovery.sa@SD": {
+   "about": "Documentaries · Saudi Arabia",
+   "name": "Asharq Discovery"
+  },
+  "BabAlHara.sa@SD": {
+   "about": "Series · Saudi Arabia",
+   "name": "Bab Al Hara"
+  },
+  "BahrainInternational.bh@SD": {
+   "about": "General TV · Bahrain",
+   "name": "Bahrain International"
+  },
+  "BahrainQuran.bh@SD": {
+   "about": "Islamic TV · Bahrain",
+   "name": "Bahrain Quran"
+  },
+  "BahrainSports2.bh@SD": {
+   "about": "Sports · Bahrain",
+   "name": "Bahrain Sports 2"
+  },
+  "BahrainTV.bh@SD": {
+   "about": "General TV · Bahrain",
+   "name": "Bahrain TV"
+  },
+  "BigTimePlus.sa@SD": {
+   "about": "General TV · Saudi Arabia",
+   "name": "Big Time Plus"
+  },
+  "CartoonNetworkArabic.ae@SD": {
+   "about": "Kids · United Arab Emirates",
+   "name": "Cartoon Network Arabic"
+  },
+  "Channel8.iq@SD": {
+   "about": "News · Iraq",
+   "name": "Channel 8 Kurdish"
+  },
+  "DabangaTV.sd@SD": {
+   "about": "News · Sudan",
+   "name": "Dabanga TV"
+  },
+  "Fairuz.sa@HD": {
+   "about": "Music · Saudi Arabia",
+   "name": "Fairuz"
+  },
+  "JordanSport.jo@SD": {
+   "about": "Sports · Jordan",
+   "name": "Jordan Sport"
+  },
+  "KTV1.kw@SD": {
+   "about": "General TV · Kuwait",
+   "name": "KTV 1"
+  },
+  "KTVNews.kw@SD": {
+   "about": "News · Kuwait",
+   "name": "KTV News"
+  },
+  "MBC1.ae@SD": {
+   "about": "General TV · United Arab Emirates",
+   "name": "MBC 1"
+  },
+  "MBC1Egypt.eg@HD": {
+   "about": "General TV · Egypt",
+   "name": "MBC 1 Egypt"
+  },
+  "MBC4.ae@SD": {
+   "about": "Entertainment · United Arab Emirates",
+   "name": "MBC 4"
+  },
+  "MBC5.ae@SD": {
+   "about": "General TV · United Arab Emirates",
+   "name": "MBC 5"
+  },
+  "MBCBollywood.ae@SD": {
+   "about": "Movies · United Arab Emirates",
+   "name": "MBC Bollywood"
+  },
+  "MBCDrama.ae@SD": {
+   "about": "Entertainment · United Arab Emirates",
+   "name": "MBC Drama"
+  },
+  "MBCIraq.iq@SD": {
+   "about": "General TV · Iraq",
+   "name": "MBC Iraq"
+  },
+  "MBCMasr2.eg@SD": {
+   "about": "General TV · Egypt",
+   "name": "MBC Masr 2"
+  },
+  "MBCMasrDrama.sa@SD": {
+   "about": "Series · Saudi Arabia",
+   "name": "MBC Masr Drama"
+  },
+  "MBCMood.sa@HD": {
+   "about": "Music · Saudi Arabia",
+   "name": "MBC Mood"
+  },
+  "MBCPlusDrama.sa@SD": {
+   "about": "Movies · Saudi Arabia",
+   "name": "MBC+ Drama"
+  },
+  "MahdawiounTV.iq@HD": {
+   "about": "Islamic TV · Iraq",
+   "name": "MahdawiounTV"
+  },
+  "MajidAlMohandis.sa@SD": {
+   "about": "Music · Saudi Arabia",
+   "name": "Majid Al Mohandis"
+  },
+  "Maraya.sa@HD": {
+   "about": "Series · Saudi Arabia",
+   "name": "Maraya"
+  },
+  "MoviesAction.sa@SD": {
+   "about": "Movies · Saudi Arabia",
+   "name": "Movies Action"
+  },
+  "MoviesThriller.sa@SD": {
+   "about": "Movies · Saudi Arabia",
+   "name": "Movies Thriller"
+  },
+  "PalestineToday.ps@SD": {
+   "about": "News · Palestine",
+   "name": "Palestine Today"
+  },
+  "QBC.qa@HD": {
+   "about": "Business news · Qatar",
+   "name": "QBC"
+  },
+  "QatarTelevision.qa@SD": {
+   "about": "General TV · Qatar",
+   "name": "Qatar Television"
+  },
+  "QatarTelevision2.qa@SD": {
+   "about": "General TV · Qatar",
+   "name": "Qatar Television 2"
+  },
+  "RabehSaqer.sa@HD": {
+   "about": "Music · Saudi Arabia",
+   "name": "Rabeh Saqer"
+  },
+  "SBC.sa@SD": {
+   "about": "General TV · Saudi Arabia",
+   "name": "SBC"
+  },
+  "SaudiThaqafiyaTV.sa@SD": {
+   "about": "Culture · Saudi Arabia",
+   "name": "Saudi Thaqafiya TV"
+  },
+  "SudanTV.sd@SD": {
+   "about": "General TV · Sudan",
+   "name": "Sudan TV"
+  },
+  "Tarab.sa@SD": {
+   "about": "Music · Saudi Arabia",
+   "name": "Tarab"
+  },
+  "ThikrayatTV.sa@SD": {
+   "about": "General TV · Saudi Arabia",
+   "name": "Thikrayat TV"
+  },
+  "ZeeAflam.ae@SD": {
+   "about": "Movies · United Arab Emirates",
+   "name": "Zee Aflam"
+  },
+  "ZeeAlwan.ae@SD": {
+   "about": "Series · United Arab Emirates",
+   "name": "Zee Alwan"
+  }
+ },
+ "searched": {
+  "Aflam.sa@SD": "2026-12-28",
+  "AjmanTV.ae@SD": "2026-12-28",
+  "AlMasirahMubacher.ye@SD": "2026-12-28",
+  "AlSaudiyaAlaan.sa@SD": "2026-12-28",
+  "AlSouriyaTV.sy@HD": "2026-12-28",
+  "Althania.sy@SD": "2026-12-28",
+  "AmmanTV.jo@SD": "2026-12-28",
+  "AnwarTV2.iq@SD": "2026-12-28",
+  "AsharqDiscovery.sa@SD": "2026-12-28",
+  "BabAlHara.sa@SD": "2026-12-28",
+  "BahrainInternational.bh@SD": "2026-12-28",
+  "BahrainQuran.bh@SD": "2026-12-28",
+  "BahrainSports2.bh@SD": "2026-12-28",
+  "BahrainTV.bh@SD": "2026-12-28",
+  "BigTimePlus.sa@SD": "2026-12-28",
+  "CartoonNetworkArabic.ae@SD": "2026-12-28",
+  "Channel8.iq@SD": "2026-12-28",
+  "DabangaTV.sd@SD": "2026-12-28",
+  "Fairuz.sa@HD": "2026-12-28",
+  "JordanSport.jo@SD": "2026-12-28",
+  "KTV1.kw@SD": "2026-12-28",
+  "KTVNews.kw@SD": "2026-12-28",
+  "MBC1.ae@SD": "2026-12-28",
+  "MBC1Egypt.eg@HD": "2026-12-28",
+  "MBC4.ae@SD": "2026-12-28",
+  "MBC5.ae@SD": "2026-12-28",
+  "MBCBollywood.ae@SD": "2026-12-28",
+  "MBCDrama.ae@SD": "2026-12-28",
+  "MBCIraq.iq@SD": "2026-12-28",
+  "MBCMasr2.eg@SD": "2026-12-28",
+  "MBCMasrDrama.sa@SD": "2026-12-28",
+  "MBCMood.sa@HD": "2026-12-28",
+  "MBCPlusDrama.sa@SD": "2026-12-28",
+  "MahdawiounTV.iq@HD": "2026-12-28",
+  "MajidAlMohandis.sa@SD": "2026-12-28",
+  "Maraya.sa@HD": "2026-12-28",
+  "MoviesAction.sa@SD": "2026-12-28",
+  "MoviesThriller.sa@SD": "2026-12-28",
+  "PalestineToday.ps@SD": "2026-12-28",
+  "QBC.qa@HD": "2026-12-28",
+  "QatarTelevision.qa@SD": "2026-12-28",
+  "QatarTelevision2.qa@SD": "2026-12-28",
+  "RabehSaqer.sa@HD": "2026-12-28",
+  "SBC.sa@SD": "2026-12-28",
+  "SaudiThaqafiyaTV.sa@SD": "2026-12-28",
+  "SudanTV.sd@SD": "2026-12-28",
+  "Tarab.sa@SD": "2026-12-28",
+  "ThikrayatTV.sa@SD": "2026-12-28",
+  "ZeeAflam.ae@SD": "2026-12-28",
+  "ZeeAlwan.ae@SD": "2026-12-28"
+ }
+}
