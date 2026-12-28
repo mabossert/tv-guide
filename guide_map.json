@@ -250,6 +250,10 @@
    "source": "xmltvfr_all",
    "channel": "CNews.fr"
   },
+  "CStar.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CStar.fr"
+  },
   "Caillou.fr@SD": {
    "source": "mjh_SamsungTVPlus_fr",
    "channel": "FR4800002NE"
@@ -314,6 +318,10 @@
    "source": "es_RAKUTEN1",
    "channel": "FR:.Ciné.Nanar.be"
   },
+  "CinePlusClassic.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "CinePlusClassic.fr"
+  },
   "CineRetrobyPlutoTV.de@FR": {
    "source": "mjh_PlutoTV_fr",
    "channel": "5f8ed168f72fcd0007e56269"
@@ -373,6 +381,10 @@
   "EmotionL.fr@SD": {
    "source": "es_RAKUTEN1",
    "channel": "FR:.Emotion`L.be"
+  },
+  "Equidia.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Equidia.fr"
   },
   "EuronewsFrench.fr@SD": {
    "source": "xmltvfr_all",
@@ -509,6 +521,10 @@
   "M6International.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "M6International.fr"
+  },
+  "M6Music.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "M6Music.fr"
   },
   "MBC2.ae@SD": {
    "source": "oe_saudiarabia",
@@ -706,6 +722,10 @@
    "source": "xmltvfr_all",
    "channel": "RMCDecouverte.fr"
   },
+  "RMCLife.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Cherie25.fr"
+  },
   "RMCStory.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "Numero23.fr"
@@ -810,6 +830,10 @@
    "source": "xmltvfr_all",
    "channel": "NT1.fr"
   },
+  "TMC.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TMC.fr"
+  },
   "TRTArabi.tr@SD": {
    "source": "es_TR3",
    "channel": "TRT.ARABI.tr"
@@ -829,6 +853,10 @@
   "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "TV5Monde.fr"
+  },
+  "TV5MondeInfo.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TV5MondeInfo.fr"
   },
   "TV5QuebecCanada.ca@SD": {
    "source": "es_CA2",
@@ -878,9 +906,37 @@
    "source": "mjh_PlutoTV_fr",
    "channel": "67b4b4a21a5ca760802d25fd"
   },
+  "TraceAfrica.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceAfrica.fr"
+  },
+  "TraceAfrikora.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceAfrikora.af"
+  },
+  "TraceAyiti.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TRACEAyiti.fr"
+  },
+  "TraceGospel.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceGospel.fr"
+  },
+  "TraceIvoire.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "Trace.ci"
+  },
+  "TraceKitoko.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceKitoko.af"
+  },
   "TraceLatina.fr@SD": {
    "source": "xmltvfr_all",
    "channel": "TraceLatina.fr"
+  },
+  "TraceMboa.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceMboa.af"
   },
   "TraceSportStars.fr@HD": {
    "source": "xmltvfr_all",
@@ -894,6 +950,10 @@
    "source": "xmltvfr_all",
    "channel": "TraceUrban.fr"
   },
+  "TraceVanillaIslands.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "TraceVanilla.frdrom"
+  },
   "TrueCrimebyPlutoTV.de@FR": {
    "source": "mjh_PlutoTV_fr",
    "channel": "5f914f4b36d67d0007a91a04"
@@ -901,6 +961,10 @@
   "UTV.iq@SD": {
    "source": "oe_egypt",
    "channel": "Utv.eg"
+  },
+  "UshuaiaTV.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "UshuaiaTV.fr"
   },
   "VosgesTV.fr@SD": {
    "source": "xmltvfr_all",
@@ -910,6 +974,10 @@
    "source": "mjh_PlutoTV_fr",
    "channel": "680291e38e1ff89c2427aefd"
   },
+  "W9.fr@SD": {
+   "source": "xmltvfr_all",
+   "channel": "W9.fr"
+  },
   "WalkerTexasRanger.us@France": {
    "source": "mjh_PlutoTV_all",
    "channel": "635659445b4c4700076d2ad1"
@@ -917,6 +985,10 @@
   "Yaquelaveritequicompte.us@France": {
    "source": "mjh_PlutoTV_fr",
    "channel": "612e044c970e6f00083bcf3b"
+  },
+  "ZeeOne.uk@French": {
+   "source": "mjh_SamsungTVPlus_fr",
+   "channel": "FR360000680"
   },
   "arte.fr@SD": {
    "source": "xmltvfr_all",
