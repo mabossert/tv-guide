@@ -198,6 +198,10 @@
    "about": "News · Kuwait",
    "name": "KTV News"
   },
+  "LauraDaveMediaTV.cm@SD": {
+   "about": "General TV · Cameroon",
+   "name": "Laura Dave Media TV"
+  },
   "LollywoodHDTV.cd@SD": {
    "about": "Movies · DR Congo",
    "name": "Lollywood HD TV"
@@ -338,6 +342,7 @@
   "JordanSport.jo@SD": "2026-12-28",
   "KTV1.kw@SD": "2026-12-28",
   "KTVNews.kw@SD": "2026-12-28",
+  "LauraDaveMediaTV.cm@SD": "2026-12-29",
   "LollywoodHDTV.cd@SD": "2026-12-28",
   "MBC1.ae@SD": "2026-12-28",
   "MBC1Egypt.eg@HD": "2026-12-28",
