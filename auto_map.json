@@ -88,6 +88,10 @@
    "channel": "Palestine.Today.ae",
    "source": "es_AE1"
   },
+  "RTNBTV.bi@SD": {
+   "channel": "RTNB.sn",
+   "source": "oe_senegal"
+  },
   "RabehSaqer.sa@HD": {
    "channel": "49923172117967",
    "source": "shahid"
@@ -286,6 +290,10 @@
    "about": "General TV · Qatar",
    "name": "Qatar Television 2"
   },
+  "RTNBTV.bi@SD": {
+   "about": "General TV · Burundi",
+   "name": "RTNB TV"
+  },
   "RabehSaqer.sa@HD": {
    "about": "Music · Saudi Arabia",
    "name": "Rabeh Saqer"
@@ -364,6 +372,7 @@
   "QBC.qa@HD": "2026-12-28",
   "QatarTelevision.qa@SD": "2026-12-28",
   "QatarTelevision2.qa@SD": "2026-12-28",
+  "RTNBTV.bi@SD": "2026-12-30",
   "RabehSaqer.sa@HD": "2026-12-28",
   "SBC.sa@SD": "2026-12-28",
   "SaudiThaqafiyaTV.sa@SD": "2026-12-28",
