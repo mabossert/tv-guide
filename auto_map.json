@@ -138,6 +138,10 @@
    "about": "General TV · Syria",
    "name": "Althania"
   },
+  "AlzargaTV.sd@SD": {
+   "about": "News · Sudan",
+   "name": "Alzarga TV"
+  },
   "AmmanTV.jo@SD": {
    "about": "General TV · Jordan",
    "name": "Amman TV"
@@ -338,6 +342,7 @@
   "AlSaudiyaAlaan.sa@SD": "2026-12-28",
   "AlSouriyaTV.sy@HD": "2026-12-28",
   "Althania.sy@SD": "2026-12-28",
+  "AlzargaTV.sd@SD": "2026-12-31",
   "AmmanTV.jo@SD": "2026-12-28",
   "AnwarTV2.iq@SD": "2026-12-28",
   "ArabicaTV.lb@SD": "2026-12-31",
