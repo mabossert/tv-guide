@@ -146,6 +146,10 @@
    "about": "News · Iraq",
    "name": "Anwar TV2"
   },
+  "ArabicaTV.lb@SD": {
+   "about": "Music · Lebanon",
+   "name": "Arabica TV"
+  },
   "AsharqDiscovery.sa@SD": {
    "about": "Documentaries · Saudi Arabia",
    "name": "Asharq Discovery"
@@ -336,6 +340,7 @@
   "Althania.sy@SD": "2026-12-28",
   "AmmanTV.jo@SD": "2026-12-28",
   "AnwarTV2.iq@SD": "2026-12-28",
+  "ArabicaTV.lb@SD": "2026-12-31",
   "AsharqDiscovery.sa@SD": "2026-12-28",
   "BabAlHara.sa@SD": "2026-12-28",
   "BahrainInternational.bh@SD": "2026-12-28",
