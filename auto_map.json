@@ -8,6 +8,10 @@
    "channel": "Ajman.TV.HD.ae",
    "source": "es_AE1"
   },
+  "AlIttihadTV.lb@SD": {
+   "channel": "Al.Ittihad.TV.ae",
+   "source": "es_AE1"
+  },
   "AmmanTV.jo@SD": {
    "channel": "Amman.TV.HD.ae",
    "source": "es_AE1"
@@ -32,9 +36,21 @@
    "channel": "49923172215352",
    "source": "shahid"
   },
+  "IciRDI.ca@SD": {
+   "channel": "ICIRDI.ca",
+   "source": "oe_canada"
+  },
   "JordanSport.jo@SD": {
    "channel": "Jordan.Sport.HD.ae",
    "source": "es_AE1"
+  },
+  "KalacTV.gn@SD": {
+   "channel": "KalacTV.af",
+   "source": "xmltvfr_all"
+  },
+  "LemanBleu.ch@SD": {
+   "channel": "LemanBleu.ch",
+   "source": "xmltvfr_all"
   },
   "MBC1.ae@SD": {
    "channel": "387238",
@@ -104,6 +120,10 @@
    "channel": "Sudan.TV.ae",
    "source": "es_AE1"
   },
+  "ViaMatele.fr@SD": {
+   "channel": "viaMaTele.fr",
+   "source": "xmltvfr_all"
+  },
   "ZeeAflam.ae@SD": {
    "channel": "Zee.Aflam.ae",
    "source": "es_AE1"
@@ -121,6 +141,10 @@
   "AjmanTV.ae@SD": {
    "about": "General TV · United Arab Emirates",
    "name": "Ajman TV"
+  },
+  "AlIttihadTV.lb@SD": {
+   "about": "General TV · Lebanon",
+   "name": "Al Ittihad TV"
   },
   "AlMasirahMubacher.ye@SD": {
    "about": "News · Yemen",
@@ -178,6 +202,10 @@
    "about": "General TV · Bahrain",
    "name": "Bahrain TV"
   },
+  "BalafonTV.cm@SD": {
+   "about": "News · Cameroon",
+   "name": "Balafon TV"
+  },
   "BigTimePlus.sa@SD": {
    "about": "General TV · Saudi Arabia",
    "name": "Big Time Plus"
@@ -198,6 +226,14 @@
    "about": "Music · Saudi Arabia",
    "name": "Fairuz"
   },
+  "IciRDI.ca@SD": {
+   "about": "News · Canada",
+   "name": "Ici RDI"
+  },
+  "ImamHusseinTV2Arabic.iq@SD": {
+   "about": "Islamic TV · Iraq",
+   "name": "Imam Hussein TV2 Arabic"
+  },
   "JordanSport.jo@SD": {
    "about": "Sports · Jordan",
    "name": "Jordan Sport"
@@ -206,13 +242,41 @@
    "about": "General TV · Kuwait",
    "name": "KTV 1"
   },
+  "KTVAlQurain.kw@SD": {
+   "about": "Islamic TV · Kuwait",
+   "name": "KTV Al Qurain"
+  },
+  "KTVArabe.kw@SD": {
+   "about": "Culture · Kuwait",
+   "name": "KTV Arabe"
+  },
+  "KTVEthraa.kw@SD": {
+   "about": "Islamic TV · Kuwait",
+   "name": "KTV Ethraa"
+  },
   "KTVNews.kw@SD": {
    "about": "News · Kuwait",
    "name": "KTV News"
   },
+  "KTVSport.kw@SD": {
+   "about": "Sports · Kuwait",
+   "name": "KTV Sport"
+  },
+  "KTVSportPlus.kw@SD": {
+   "about": "Sports · Kuwait",
+   "name": "KTV Sport Plus"
+  },
+  "KalacTV.gn@SD": {
+   "about": "General TV · Guinea",
+   "name": "Kalac TV"
+  },
   "LauraDaveMediaTV.cm@SD": {
    "about": "General TV · Cameroon",
    "name": "Laura Dave Media TV"
+  },
+  "LemanBleu.ch@SD": {
+   "about": "News · Switzerland",
+   "name": "Léman Bleu"
   },
   "LollywoodHDTV.cd@SD": {
    "about": "Movies · DR Congo",
@@ -262,6 +326,18 @@
    "about": "Movies · Saudi Arabia",
    "name": "MBC+ Drama"
   },
+  "MPlus.sa@SD": {
+   "about": "Music · Saudi Arabia",
+   "name": "M+"
+  },
+  "MTA1World.uk@SD": {
+   "about": "Islamic TV · United Kingdom",
+   "name": "MTA1 World"
+  },
+  "MTA2Europe.uk@SD": {
+   "about": "Islamic TV · United Kingdom",
+   "name": "MTA2 Europe"
+  },
   "MahdawiounTV.iq@HD": {
    "about": "Islamic TV · Iraq",
    "name": "MahdawiounTV"
@@ -281,6 +357,10 @@
   "MoviesThriller.sa@SD": {
    "about": "Movies · Saudi Arabia",
    "name": "Movies Thriller"
+  },
+  "NBN.lb@SD": {
+   "about": "General TV · Lebanon",
+   "name": "NBN"
   },
   "PalestineToday.ps@SD": {
    "about": "News · Palestine",
@@ -306,9 +386,17 @@
    "about": "Music · Saudi Arabia",
    "name": "Rabeh Saqer"
   },
+  "RadioTVBasseTerre.gp@SD": {
+   "about": "General TV · Guadeloupe",
+   "name": "Radio TV Basse-Terre"
+  },
   "SBC.sa@SD": {
    "about": "General TV · Saudi Arabia",
    "name": "SBC"
+  },
+  "Sahara24.mr@HD": {
+   "about": "News · Mauritania",
+   "name": "Sahara 24"
   },
   "SaudiThaqafiyaTV.sa@SD": {
    "about": "Culture · Saudi Arabia",
@@ -326,6 +414,14 @@
    "about": "General TV · Saudi Arabia",
    "name": "Thikrayat TV"
   },
+  "ViaMatele.fr@SD": {
+   "about": "General TV · France",
+   "name": "ViaMatele"
+  },
+  "Zagros24.iq@SD": {
+   "about": "News · Iraq",
+   "name": "Zagros 24"
+  },
   "ZeeAflam.ae@SD": {
    "about": "Movies · United Arab Emirates",
    "name": "Zee Aflam"
@@ -333,11 +429,16 @@
   "ZeeAlwan.ae@SD": {
    "about": "Series · United Arab Emirates",
    "name": "Zee Alwan"
+  },
+  "ZikaTV.fr@HD": {
+   "about": "Music · France",
+   "name": "ZikaTV"
   }
  },
  "searched": {
   "Aflam.sa@SD": "2026-12-28",
   "AjmanTV.ae@SD": "2026-12-28",
+  "AlIttihadTV.lb@SD": "2027-01-02",
   "AlMasirahMubacher.ye@SD": "2026-12-28",
   "AlSaudiyaAlaan.sa@SD": "2026-12-28",
   "AlSouriyaTV.sy@HD": "2026-12-28",
@@ -352,15 +453,25 @@
   "BahrainQuran.bh@SD": "2026-12-28",
   "BahrainSports2.bh@SD": "2026-12-28",
   "BahrainTV.bh@SD": "2026-12-28",
+  "BalafonTV.cm@SD": "2027-01-02",
   "BigTimePlus.sa@SD": "2026-12-28",
   "CartoonNetworkArabic.ae@SD": "2026-12-28",
   "Channel8.iq@SD": "2026-12-28",
   "DabangaTV.sd@SD": "2026-12-28",
   "Fairuz.sa@HD": "2026-12-28",
+  "IciRDI.ca@SD": "2027-01-02",
+  "ImamHusseinTV2Arabic.iq@SD": "2027-01-02",
   "JordanSport.jo@SD": "2026-12-28",
   "KTV1.kw@SD": "2026-12-28",
+  "KTVAlQurain.kw@SD": "2027-01-02",
+  "KTVArabe.kw@SD": "2027-01-02",
+  "KTVEthraa.kw@SD": "2027-01-02",
   "KTVNews.kw@SD": "2026-12-28",
+  "KTVSport.kw@SD": "2027-01-02",
+  "KTVSportPlus.kw@SD": "2027-01-02",
+  "KalacTV.gn@SD": "2027-01-02",
   "LauraDaveMediaTV.cm@SD": "2026-12-29",
+  "LemanBleu.ch@SD": "2027-01-02",
   "LollywoodHDTV.cd@SD": "2026-12-28",
   "MBC1.ae@SD": "2026-12-28",
   "MBC1Egypt.eg@HD": "2026-12-28",
@@ -373,23 +484,32 @@
   "MBCMasrDrama.sa@SD": "2026-12-28",
   "MBCMood.sa@HD": "2026-12-28",
   "MBCPlusDrama.sa@SD": "2026-12-28",
+  "MPlus.sa@SD": "2027-01-02",
+  "MTA1World.uk@SD": "2027-01-02",
+  "MTA2Europe.uk@SD": "2027-01-02",
   "MahdawiounTV.iq@HD": "2026-12-28",
   "MajidAlMohandis.sa@SD": "2026-12-28",
   "Maraya.sa@HD": "2026-12-28",
   "MoviesAction.sa@SD": "2026-12-28",
   "MoviesThriller.sa@SD": "2026-12-28",
+  "NBN.lb@SD": "2027-01-02",
   "PalestineToday.ps@SD": "2026-12-28",
   "QBC.qa@HD": "2026-12-28",
   "QatarTelevision.qa@SD": "2026-12-28",
   "QatarTelevision2.qa@SD": "2026-12-28",
   "RTNBTV.bi@SD": "2026-12-30",
   "RabehSaqer.sa@HD": "2026-12-28",
+  "RadioTVBasseTerre.gp@SD": "2027-01-02",
   "SBC.sa@SD": "2026-12-28",
+  "Sahara24.mr@HD": "2027-01-02",
   "SaudiThaqafiyaTV.sa@SD": "2026-12-28",
   "SudanTV.sd@SD": "2026-12-28",
   "Tarab.sa@SD": "2026-12-28",
   "ThikrayatTV.sa@SD": "2026-12-28",
+  "ViaMatele.fr@SD": "2027-01-02",
+  "Zagros24.iq@SD": "2027-01-02",
   "ZeeAflam.ae@SD": "2026-12-28",
-  "ZeeAlwan.ae@SD": "2026-12-28"
+  "ZeeAlwan.ae@SD": "2026-12-28",
+  "ZikaTV.fr@HD": "2027-01-02"
  }
 }
